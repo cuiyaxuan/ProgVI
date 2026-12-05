@@ -1,0 +1,86 @@
+gene,n_changed_layers,layers,direction,min_q,t50_by_layer,delta_end_by_layer,pattern,order_slope,order_ci_lo,order_ci_hi,amplitude_slope,seaad_core,in_merfish_panel
+SLC18A2,1,L2/3,down,0.0701096723065763,L2/3:1.87,L2/3:-1.00,single layer (L2/3),,,,,,False
+SLC8A1-AS1,1,L2/3,down,0.0701096723065763,L2/3:1.86,L2/3:-0.72,single layer (L2/3),,,,,,False
+OVOL2,1,L2/3,down,0.0853586289944025,L2/3:4.39,L2/3:-0.40,single layer (L2/3),,,,,,False
+CHRNB3,1,L2/3,down,0.0988077546431312,L2/3:4.52,L2/3:-0.69,single layer (L2/3),,,,,,False
+CMTM7,1,L4,down,0.0494429967360311,L4:4.37,L4:-0.86,single layer (L4),,,,,,False
+MT-ATP8,1,L4,up,0.0494429967360311,L4:1.97,L4:1.10,single layer (L4),,,,,,False
+MT-ND5,1,L4,up,0.0494429967360311,L4:1.85,L4:0.65,single layer (L4),,,,,,False
+SUN3,1,L4,down,0.0494429967360311,L4:4.24,L4:-0.71,single layer (L4),,,,,,False
+CDH18-AS1,1,L4,down,0.0647846446332873,L4:1.97,L4:-1.04,single layer (L4),,,,,,False
+MT-CYB,1,L4,up,0.0647846446332873,L4:1.79,L4:0.58,single layer (L4),,,,,,False
+RFX4,1,L4,down,0.0647846446332873,L4:1.90,L4:-1.02,single layer (L4),,,,,,False
+ZC3H11B,1,L4,up,0.0647846446332873,L4:1.99,L4:0.60,single layer (L4),,,,,,False
+ARHGAP26-AS1,1,L4,down,0.0656624484471105,L4:1.85,L4:-1.36,single layer (L4),,,,,,False
+GRM7-AS1,1,L4,down,0.0656624484471105,L4:1.73,L4:-1.09,single layer (L4),,,,,,False
+MT-ND3,1,L4,up,0.0656624484471105,L4:1.81,L4:0.86,single layer (L4),,,,,,False
+SPDYE3,1,L4,down,0.0656624484471105,L4:1.97,L4:-1.22,single layer (L4),,,,,,False
+DHFR,1,L4,up,0.0701096723065763,L4:1.75,L4:0.66,single layer (L4),,,,,,False
+ERG,1,L4,down,0.0701096723065763,L4:4.36,L4:-0.79,single layer (L4),,,,,,False
+HIPK4,1,L4,down,0.0701096723065763,L4:1.84,L4:-1.06,single layer (L4),,,,,,False
+KCNIP2-AS1,1,L4,down,0.0701096723065763,L4:2.21,L4:-0.69,single layer (L4),,,,,,False
+KCNMB2-AS1,1,L4,down,0.0701096723065763,L4:1.78,L4:-0.87,single layer (L4),,,,,,False
+LRTM1,1,L4,down,0.0701096723065763,L4:4.13,L4:-0.84,single layer (L4),,,,,,False
+LY86,1,L4,down,0.0701096723065763,L4:1.94,L4:-0.79,single layer (L4),,,,,,False
+MT-ND4L,1,L4,up,0.0701096723065763,L4:1.93,L4:0.86,single layer (L4),,,,,,False
+PRKCA-AS1,1,L4,down,0.0701096723065763,L4:1.84,L4:-1.24,single layer (L4),,,,,,False
+CTNNA3,1,L4,down,0.0703144502220702,L4:1.78,L4:-0.40,single layer (L4),,,,,,False
+TIMP3,1,L4,down,0.0703144502220702,L4:1.72,L4:-1.28,single layer (L4),,,,,,False
+LMOD3,1,L4,down,0.0780596766495958,L4:1.79,L4:-0.87,single layer (L4),,,,,,False
+MYO10,1,L4,down,0.0780596766495958,L4:3.51,L4:-0.39,single layer (L4),,,,,,False
+FAM86C1,1,L4,down,0.0813305026400905,L4:4.25,L4:-0.70,single layer (L4),,,,,,False
+HES4,1,L4,down,0.0813305026400905,L4:3.62,L4:-0.37,single layer (L4),,,,,,False
+RIN3,1,L4,down,0.0813305026400905,L4:4.43,L4:-0.47,single layer (L4),,,,,,False
+ARHGAP29,1,L4,down,0.0830640685656922,L4:3.28,L4:-0.43,single layer (L4),,,,,,False
+RMI2,1,L4,down,0.0846070536068033,L4:4.08,L4:-0.59,single layer (L4),,,,,,False
+SMIM20,1,L4,down,0.0846070536068033,L4:1.49,L4:-0.44,single layer (L4),,,,,,False
+NANS,1,L4,down,0.0916120696685445,L4:1.81,L4:-0.48,single layer (L4),,,,,,False
+CHST9,1,L4,down,0.0943854715600693,L4:1.87,L4:-0.79,single layer (L4),,,,,,False
+FN1,1,L4,down,0.0943854715600693,L4:1.54,L4:-1.02,single layer (L4),,,,,,False
+MT-ND4,1,L4,up,0.0953149451172648,L4:1.77,L4:0.56,single layer (L4),,,,,,False
+DUOX1,1,L4,down,0.095400621553919,L4:1.92,L4:-0.87,single layer (L4),,,,,,False
+MTRNR2L12,1,L4,up,0.0956608036311435,L4:1.71,L4:0.87,single layer (L4),,,,,,False
+YIF1A,1,L4,down,0.0956608036311435,L4:4.34,L4:-0.60,single layer (L4),,,,,,False
+CCDC60,1,L4,down,0.0983989486741713,L4:1.92,L4:-0.91,single layer (L4),,,,,,False
+ADTRP,1,L5,down,0.0426049477984009,L5:3.92,L5:-0.49,single layer (L5),,,,,,False
+AP4B1-AS1,1,L5,down,0.0656624484471105,L5:4.30,L5:-0.72,single layer (L5),,,,,,False
+CAMK2D,1,L5,down,0.0701096723065763,L5:2.84,L5:-0.16,single layer (L5),,,,,,False
+FZD1,1,L5,up,0.0701096723065763,L5:4.33,L5:0.62,single layer (L5),,,,,,False
+TRPC4,1,L5,up,0.0701096723065763,L5:3.58,L5:0.33,single layer (L5),,,,,,False
+RORA-AS1,1,L5,down,0.0703144502220702,L5:1.90,L5:-0.69,single layer (L5),,,,,,False
+PDE1C,1,L5,down,0.0724755945476418,L5:2.83,L5:-0.20,single layer (L5),,,,,,False
+UST,1,L5,down,0.0813305026400905,L5:4.57,L5:-0.37,single layer (L5),,,,,down,False
+ZBTB20-AS5,1,L5,down,0.0830640685656922,L5:1.56,L5:-0.87,single layer (L5),,,,,,False
+PCSK1,1,L5,down,0.0832578046696828,L5:3.58,L5:-0.34,single layer (L5),,,,,,False
+RBM20,1,L5,down,0.0832578046696828,L5:2.89,L5:-0.28,single layer (L5),,,,,,False
+RPH3A,1,L5,down,0.0832578046696828,L5:4.64,L5:-0.20,single layer (L5),,,,,down,False
+SMIM18,1,L5,down,0.0832578046696828,L5:3.93,L5:-0.57,single layer (L5),,,,,,False
+KDM6B,1,L5,up,0.0846070536068033,L5:3.60,L5:0.27,single layer (L5),,,,,,False
+RCSD1,1,L5,down,0.0846070536068033,L5:4.07,L5:-0.38,single layer (L5),,,,,,False
+PHLDB2,1,L5,down,0.0850774479630029,L5:4.55,L5:-0.50,single layer (L5),,,,,,False
+HTR4,1,L5,down,0.0934312527377159,L5:2.83,L5:-0.24,single layer (L5),,,,,,False
+PPP1R1A,1,L5,up,0.0934312527377159,L5:4.33,L5:0.26,single layer (L5),,,,,,False
+CDH13,1,L5,down,0.0948565483285129,L5:4.53,L5:-0.24,single layer (L5),,,,,,False
+KCNIP2,1,L5,up,0.0948565483285129,L5:3.58,L5:0.34,single layer (L5),,,,,,False
+ETV5,1,L5,down,0.095400621553919,L5:4.61,L5:-0.41,single layer (L5),,,,,,False
+NBEAL2,1,L5,up,0.0956608036311435,L5:4.35,L5:0.33,single layer (L5),,,,,,False
+NR4A3,1,L6,down,0.0647846446332873,L6:3.24,L6:-0.53,single layer (L6),,,,,,False
+PCED1B,1,L6,down,0.0701096723065763,L6:4.24,L6:-0.56,single layer (L6),,,,,,False
+GAD1,1,L6,down,0.0703144502220702,L6:3.79,L6:-0.57,single layer (L6),,,,,,False
+RNF152,1,L6,up,0.0832578046696828,L6:3.14,L6:0.59,single layer (L6),,,,,,False
+SHROOM3,1,L6,down,0.0832578046696828,L6:3.27,L6:-0.36,single layer (L6),,,,,,False
+KIF6,1,L6,down,0.0859746337501002,L6:3.29,L6:-0.43,single layer (L6),,,,,,False
+SCUBE3,1,L6,down,0.0943854715600693,L6:4.46,L6:-0.98,single layer (L6),,,,,,False
+COL24A1,1,L6,down,0.095400621553919,L6:3.47,L6:-0.34,single layer (L6),,,,,,False
+CSRP1,1,L6,up,0.0954827057143681,L6:3.63,L6:0.33,single layer (L6),,,,,,False
+MAS1,1,L6,down,0.0956608036311435,L6:3.92,L6:-0.49,single layer (L6),,,,,,False
+ZBBX,1,L6,down,0.0992929341905489,L6:4.38,L6:-0.33,single layer (L6),,,,,,False
+SPRY4-AS1,3,"L4,L5,L6",down,0.0335869162257757,L4:4.63;L5:4.62;L6:4.59,L4:-0.60;L5:-0.78;L6:-0.66,synchronous,-0.0219638030130506,-0.426502593755777,0.4122303323921463,0.0298083180650886,down,False
+PDE10A,2,"L5,L6",down,0.0426049477984009,L5:4.15;L6:4.48,L5:-0.35;L6:-0.51,synchronous,0.333273201921272,-1.4372459412621883,2.393111961943482,0.1543111090001629,down,False
+SPON2,3,"L2/3,L4,L6",down,0.0647846446332873,L2/3:2.65;L4:2.34;L6:2.64,L2/3:-0.44;L4:-0.56;L6:-0.53,synchronous,0.0195425348482928,-0.5625621894989542,0.6570342923418188,0.0240979366830847,,False
+CRYM,2,"L4,L5",down,0.0701096723065763,L4:4.10;L5:4.32,L4:-0.34;L5:-0.31,synchronous,0.2229718155135455,-1.0399747874758651,2.831386156360973,-0.0255647505469815,,False
+SLC22A8,2,"L5,L6",down,0.0701096723065763,L5:1.90;L6:4.37,L5:-1.00;L6:-0.80,synchronous,2.475593582830628,-1.6959472765083767,3.008115103814424,-0.2033612309916403,,False
+PDE5A,2,"L2/3,L4",down,0.0724755945476418,L2/3:1.99;L4:1.71,L2/3:-1.16;L4:-1.12,synchronous,-0.2716035064245259,-2.6625945065535306,2.356177315813845,-0.0347051727753663,,False
+Z83844.2,2,"L2/3,L5",down,0.0724755945476418,L2/3:1.90;L5:4.13,L2/3:-0.85;L5:-0.79,synchronous,1.110839867290779,-1.1880660138287733,1.422822452169881,-0.0324348960226257,,False
+SLC22A6,2,"L2/3,L5",down,0.0813305026400905,L2/3:3.83;L5:4.05,L2/3:-0.86;L5:-0.91,synchronous,0.1095536798413902,-1.3286141377004446,1.3117124925420425,0.0280326275100799,,False
+CACTIN,2,"L4,L5",up,0.092647641932187,L4:4.20;L5:4.50,L4:0.27;L5:0.26,synchronous,0.299811242712671,-1.6556875778634517,1.2502176787317714,-0.0066172022126865,,False

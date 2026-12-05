@@ -1,0 +1,18 @@
+class,celltype,down,up,total,mean_stability
+gaba,Chandelier,4,2,6,0.46666666666666673
+gaba,Lamp5,6,5,11,0.7818181818181817
+gaba,Lamp5 Lhx6,3,0,3,0.7999999999999999
+gaba,Pax6,3,1,4,0.55
+gaba,Pvalb,3,0,3,0.7333333333333334
+gaba,Sncg,9,2,11,0.8545454545454546
+gaba,Sst,3,1,4,0.55
+gaba,Vip,13,5,18,0.8333333333333334
+glut,L2/3 IT,1,0,1,0.6
+glut,L4 IT,7,3,10,0.54
+glut,L5 IT,5,4,9,0.7111111111111111
+glut,L6 CT,2,0,2,0.4
+glut,L6 IT,4,0,4,0.85
+glut,L6 IT Car3,2,0,2,0.7
+glut,L6b,1,1,2,0.2
+nonneuronal,Astrocyte,0,1,1,1.0
+nonneuronal,Immune,0,1,1,1.0

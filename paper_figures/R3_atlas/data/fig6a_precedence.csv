@@ -1,0 +1,947 @@
+earlier,later,P(earlier first),non_overlapping
+Chandelier (gaba),[set] Reactome_2022:Metabolism R-HSA-1430728,0.5333333333333333,False
+Chandelier (gaba),L6 IT (glut),0.36666666666666664,False
+Chandelier (gaba),L4 IT (glut),0.43333333333333335,False
+Chandelier (gaba),[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,0.5333333333333333,False
+Chandelier (gaba),[class] glut down,0.3,False
+Chandelier (gaba),[set] Reactome_2022:Signaling By GPCR R-HSA-372790,0.6666666666666666,False
+Chandelier (gaba),[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.6666666666666666,False
+Chandelier (gaba),[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.5333333333333333,False
+Chandelier (gaba),[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.6333333333333333,False
+Chandelier (gaba),[set] Reactome_2022:Signal Transduction R-HSA-162582,0.6666666666666666,False
+Chandelier (gaba),[set] Reactome_2022:Hemostasis R-HSA-109582,0.6333333333333333,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.6,False
+Chandelier (gaba),Sst (gaba),0.6333333333333333,False
+Chandelier (gaba),[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.43333333333333335,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.5,False
+Chandelier (gaba),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.4666666666666667,False
+Chandelier (gaba),Lamp5 (gaba),0.5666666666666667,False
+Chandelier (gaba),[class] glut up,0.5666666666666667,False
+Chandelier (gaba),[class] gaba up,0.7,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.36666666666666664,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.43333333333333335,False
+Chandelier (gaba),Pax6 (gaba),0.6666666666666666,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.5,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.5666666666666667,False
+Chandelier (gaba),L5 IT (glut),0.43333333333333335,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.6,False
+Chandelier (gaba),[class] gaba down,0.7,False
+Chandelier (gaba),Pvalb (gaba),0.6666666666666666,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.43333333333333335,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.43333333333333335,False
+Chandelier (gaba),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6,False
+Chandelier (gaba),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6,False
+Chandelier (gaba),[set] Reactome_2022:Disease R-HSA-1643685,0.5666666666666667,False
+Chandelier (gaba),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6333333333333333,False
+Chandelier (gaba),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4666666666666667,False
+Chandelier (gaba),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5,False
+Chandelier (gaba),Vip (gaba),0.9,False
+Chandelier (gaba),Sncg (gaba),0.6666666666666666,False
+Chandelier (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6333333333333333,False
+Chandelier (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6333333333333333,False
+Chandelier (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,L6 IT (glut),0.3,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,L4 IT (glut),0.43333333333333335,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,0.43333333333333335,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[class] glut down,0.2,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Signaling By GPCR R-HSA-372790,0.4666666666666667,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.4666666666666667,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.3,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.4,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.5333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Hemostasis R-HSA-109582,0.4,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.36666666666666664,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,Sst (gaba),0.6333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.4,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.26666666666666666,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.4,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,Lamp5 (gaba),0.5,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[class] glut up,0.43333333333333335,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[class] gaba up,0.5333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.23333333333333334,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.3,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,Pax6 (gaba),0.6333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.3333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.3333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,L5 IT (glut),0.4,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[class] gaba down,0.6333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,Pvalb (gaba),0.5,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.3333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.36666666666666664,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.36666666666666664,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Disease R-HSA-1643685,0.5,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5333333333333333,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,Vip (gaba),0.8,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,Sncg (gaba),0.6666666666666666,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5666666666666667,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5666666666666667,False
+[set] Reactome_2022:Metabolism R-HSA-1430728,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6333333333333333,False
+L6 IT (glut),L4 IT (glut),0.6,False
+L6 IT (glut),[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,0.6666666666666666,False
+L6 IT (glut),[class] glut down,0.4666666666666667,False
+L6 IT (glut),[set] Reactome_2022:Signaling By GPCR R-HSA-372790,0.7666666666666667,False
+L6 IT (glut),[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.7666666666666667,False
+L6 IT (glut),[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.6666666666666666,False
+L6 IT (glut),[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.7666666666666667,False
+L6 IT (glut),[set] Reactome_2022:Signal Transduction R-HSA-162582,0.7666666666666667,False
+L6 IT (glut),[set] Reactome_2022:Hemostasis R-HSA-109582,0.7666666666666667,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.6333333333333333,False
+L6 IT (glut),Sst (gaba),0.6,False
+L6 IT (glut),[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.5,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.5333333333333333,False
+L6 IT (glut),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.5,False
+L6 IT (glut),Lamp5 (gaba),0.7666666666666667,False
+L6 IT (glut),[class] glut up,0.6333333333333333,False
+L6 IT (glut),[class] gaba up,0.6333333333333333,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.6333333333333333,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.4666666666666667,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.5333333333333333,False
+L6 IT (glut),Pax6 (gaba),0.7666666666666667,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.5666666666666667,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.5333333333333333,False
+L6 IT (glut),L5 IT (glut),0.5333333333333333,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.6333333333333333,False
+L6 IT (glut),[class] gaba down,0.7333333333333333,False
+L6 IT (glut),Pvalb (gaba),0.7,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.5,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.5333333333333333,False
+L6 IT (glut),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6,False
+L6 IT (glut),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6,False
+L6 IT (glut),[set] Reactome_2022:Disease R-HSA-1643685,0.6,False
+L6 IT (glut),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7,False
+L6 IT (glut),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5666666666666667,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.5,False
+L6 IT (glut),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.6,False
+L6 IT (glut),Vip (gaba),0.8666666666666667,False
+L6 IT (glut),Sncg (gaba),0.8333333333333334,False
+L6 IT (glut),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+L6 IT (glut),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+L6 IT (glut),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+L4 IT (glut),[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,0.5,False
+L4 IT (glut),[class] glut down,0.23333333333333334,False
+L4 IT (glut),[set] Reactome_2022:Signaling By GPCR R-HSA-372790,0.6333333333333333,False
+L4 IT (glut),[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.6333333333333333,False
+L4 IT (glut),[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.5,False
+L4 IT (glut),[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.6333333333333333,False
+L4 IT (glut),[set] Reactome_2022:Signal Transduction R-HSA-162582,0.6666666666666666,False
+L4 IT (glut),[set] Reactome_2022:Hemostasis R-HSA-109582,0.6333333333333333,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.5333333333333333,False
+L4 IT (glut),Sst (gaba),0.6,False
+L4 IT (glut),[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.4,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.3333333333333333,False
+L4 IT (glut),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.5,False
+L4 IT (glut),Lamp5 (gaba),0.6333333333333333,False
+L4 IT (glut),[class] glut up,0.5666666666666667,False
+L4 IT (glut),[class] gaba up,0.6,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.4666666666666667,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3333333333333333,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.36666666666666664,False
+L4 IT (glut),Pax6 (gaba),0.7,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.36666666666666664,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.43333333333333335,False
+L4 IT (glut),L5 IT (glut),0.4666666666666667,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.6,False
+L4 IT (glut),[class] gaba down,0.7333333333333333,False
+L4 IT (glut),Pvalb (gaba),0.6333333333333333,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.4666666666666667,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.43333333333333335,False
+L4 IT (glut),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5,False
+L4 IT (glut),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5,False
+L4 IT (glut),[set] Reactome_2022:Disease R-HSA-1643685,0.6,False
+L4 IT (glut),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6333333333333333,False
+L4 IT (glut),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.43333333333333335,False
+L4 IT (glut),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.4666666666666667,False
+L4 IT (glut),Vip (gaba),0.9333333333333333,False
+L4 IT (glut),Sncg (gaba),0.7,False
+L4 IT (glut),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6666666666666666,False
+L4 IT (glut),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6666666666666666,False
+L4 IT (glut),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[class] glut down,0.3333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Signaling By GPCR R-HSA-372790,0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.3333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Hemostasis R-HSA-109582,0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,Sst (gaba),0.6,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.3,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,Lamp5 (gaba),0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[class] glut up,0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[class] gaba up,0.43333333333333335,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,Pax6 (gaba),0.5666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.3333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.3333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,L5 IT (glut),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[class] gaba down,0.5333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,Pvalb (gaba),0.5,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Disease R-HSA-1643685,0.5333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.5,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5333333333333333,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,Vip (gaba),0.7,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,Sncg (gaba),0.6,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5666666666666667,False
+[set] Reactome_2022:G Alpha (I) Signaling Events R-HSA-418594,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6,False
+[class] glut down,[set] Reactome_2022:Signaling By GPCR R-HSA-372790,0.8333333333333334,False
+[class] glut down,[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.8333333333333334,False
+[class] glut down,[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.6,False
+[class] glut down,[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.8,False
+[class] glut down,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.8666666666666667,False
+[class] glut down,[set] Reactome_2022:Hemostasis R-HSA-109582,0.8,False
+[class] glut down,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.7333333333333333,False
+[class] glut down,Sst (gaba),0.6666666666666666,False
+[class] glut down,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.7333333333333333,False
+[class] glut down,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.6,False
+[class] glut down,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.7666666666666667,False
+[class] glut down,Lamp5 (gaba),0.9,False
+[class] glut down,[class] glut up,0.8333333333333334,False
+[class] glut down,[class] gaba up,0.9,False
+[class] glut down,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.7333333333333333,False
+[class] glut down,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.4666666666666667,False
+[class] glut down,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.6666666666666666,False
+[class] glut down,Pax6 (gaba),0.9,False
+[class] glut down,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.7,False
+[class] glut down,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.6666666666666666,False
+[class] glut down,L5 IT (glut),0.7666666666666667,False
+[class] glut down,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.8666666666666667,False
+[class] glut down,[class] gaba down,0.9333333333333333,False
+[class] glut down,Pvalb (gaba),0.7333333333333333,False
+[class] glut down,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.5666666666666667,False
+[class] glut down,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.7,False
+[class] glut down,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6,False
+[class] glut down,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6,False
+[class] glut down,[set] Reactome_2022:Disease R-HSA-1643685,0.8333333333333334,False
+[class] glut down,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.9,False
+[class] glut down,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.7666666666666667,False
+[class] glut down,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.7666666666666667,False
+[class] glut down,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.8333333333333334,False
+[class] glut down,Vip (gaba),0.9666666666666667,False
+[class] glut down,Sncg (gaba),0.8,False
+[class] glut down,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7333333333333333,False
+[class] glut down,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7333333333333333,False
+[class] glut down,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,0.0,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.26666666666666666,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.4666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.4666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Hemostasis R-HSA-109582,0.4666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.4,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,Sst (gaba),0.5333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.26666666666666666,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.23333333333333334,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.3333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,Lamp5 (gaba),0.43333333333333335,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[class] glut up,0.36666666666666664,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[class] gaba up,0.43333333333333335,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.43333333333333335,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.23333333333333334,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.3,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,Pax6 (gaba),0.5666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.23333333333333334,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.3,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,L5 IT (glut),0.3,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.4,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[class] gaba down,0.5666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,Pvalb (gaba),0.4,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.3333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Disease R-HSA-1643685,0.4666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.5,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.4666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.3333333333333333,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,Vip (gaba),0.8333333333333334,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,Sncg (gaba),0.6,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5666666666666667,False
+[set] Reactome_2022:Signaling By GPCR R-HSA-372790,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,0.26666666666666666,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.4666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.4666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Hemostasis R-HSA-109582,0.4666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.4,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,Sst (gaba),0.5333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.26666666666666666,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.23333333333333334,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.3333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,Lamp5 (gaba),0.43333333333333335,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[class] glut up,0.36666666666666664,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[class] gaba up,0.43333333333333335,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.43333333333333335,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.23333333333333334,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.3,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,Pax6 (gaba),0.5666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.23333333333333334,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.3,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,L5 IT (glut),0.3,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.4,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[class] gaba down,0.5666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,Pvalb (gaba),0.4,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.3333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Disease R-HSA-1643685,0.4666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.5,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.4666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.3333333333333333,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,Vip (gaba),0.8333333333333334,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,Sncg (gaba),0.6,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5666666666666667,False
+[set] Reactome_2022:GPCR Downstream Signaling R-HSA-388396,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,0.3,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.5,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Hemostasis R-HSA-109582,0.3,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.26666666666666666,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,Sst (gaba),0.6333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.5333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.43333333333333335,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.5333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,Lamp5 (gaba),0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[class] glut up,0.5333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[class] gaba up,0.6333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.6333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.5333333333333333,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,Pax6 (gaba),0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.4666666666666667,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.43333333333333335,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,L5 IT (glut),0.5,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.6,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[class] gaba down,0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,Pvalb (gaba),0.6,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.36666666666666664,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.5666666666666667,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6666666666666666,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6666666666666666,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Disease R-HSA-1643685,0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5666666666666667,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4666666666666667,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,Vip (gaba),0.8333333333333334,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,Sncg (gaba),0.6666666666666666,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] Reactome_2022:G Alpha (S) Signaling Events R-HSA-418555,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Signal Transduction R-HSA-162582,0.4666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Hemostasis R-HSA-109582,0.0,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.03333333333333333,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,Sst (gaba),0.5666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.4666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.4,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.4666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,Lamp5 (gaba),0.6,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[class] glut up,0.43333333333333335,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[class] gaba up,0.5666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.26666666666666666,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.43333333333333335,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,Pax6 (gaba),0.6666666666666666,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.4,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.43333333333333335,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,L5 IT (glut),0.43333333333333335,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5333333333333333,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[class] gaba down,0.6666666666666666,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,Pvalb (gaba),0.5666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3333333333333333,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.5,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Disease R-HSA-1643685,0.5666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.4666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,Vip (gaba),0.7666666666666667,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,Sncg (gaba),0.6666666666666666,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6,False
+[set] Reactome_2022:Platelet Homeostasis R-HSA-418346,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6666666666666666,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Hemostasis R-HSA-109582,0.4,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.3333333333333333,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,Sst (gaba),0.5666666666666667,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.2,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.13333333333333333,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.2,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,Lamp5 (gaba),0.43333333333333335,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[class] glut up,0.36666666666666664,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[class] gaba up,0.6,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.36666666666666664,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.26666666666666666,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.2,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,Pax6 (gaba),0.6333333333333333,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.16666666666666666,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.2,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,L5 IT (glut),0.3,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[class] gaba down,0.6666666666666666,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,Pvalb (gaba),0.4,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.2,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.23333333333333334,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Disease R-HSA-1643685,0.5,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.26666666666666666,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.26666666666666666,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,Vip (gaba),0.8666666666666667,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,Sncg (gaba),0.5666666666666667,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5666666666666667,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5666666666666667,False
+[set] Reactome_2022:Signal Transduction R-HSA-162582,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),0.03333333333333333,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,Sst (gaba),0.5666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.4666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.4,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.4666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,Lamp5 (gaba),0.6,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[class] glut up,0.43333333333333335,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[class] gaba up,0.5666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.26666666666666666,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.43333333333333335,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,Pax6 (gaba),0.6666666666666666,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.4,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.43333333333333335,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,L5 IT (glut),0.43333333333333335,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5333333333333333,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[class] gaba down,0.6666666666666666,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,Pvalb (gaba),0.5666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3333333333333333,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.5,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] Reactome_2022:Disease R-HSA-1643685,0.5666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.4666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,Vip (gaba),0.7666666666666667,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,Sncg (gaba),0.6666666666666666,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6,False
+[set] Reactome_2022:Hemostasis R-HSA-109582,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6666666666666666,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),Sst (gaba),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.5,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),Lamp5 (gaba),0.6,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[class] glut up,0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[class] gaba up,0.6,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),Pax6 (gaba),0.7333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),L5 IT (glut),0.5,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.6,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[class] gaba down,0.6666666666666666,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),Pvalb (gaba),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.36666666666666664,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] Reactome_2022:Disease R-HSA-1643685,0.6,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),Vip (gaba),0.8666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),Sncg (gaba),0.7,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Intracellular Signal Transduction (GO:1902532),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7,False
+Sst (gaba),[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),0.36666666666666664,False
+Sst (gaba),[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.3333333333333333,False
+Sst (gaba),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.3333333333333333,False
+Sst (gaba),Lamp5 (gaba),0.36666666666666664,False
+Sst (gaba),[class] glut up,0.4,False
+Sst (gaba),[class] gaba up,0.4,False
+Sst (gaba),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.4,False
+Sst (gaba),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.23333333333333334,False
+Sst (gaba),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.26666666666666666,False
+Sst (gaba),Pax6 (gaba),0.4666666666666667,False
+Sst (gaba),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.3333333333333333,False
+Sst (gaba),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.36666666666666664,False
+Sst (gaba),L5 IT (glut),0.4,False
+Sst (gaba),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.43333333333333335,False
+Sst (gaba),[class] gaba down,0.4666666666666667,False
+Sst (gaba),Pvalb (gaba),0.4666666666666667,False
+Sst (gaba),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.36666666666666664,False
+Sst (gaba),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.4,False
+Sst (gaba),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.3333333333333333,False
+Sst (gaba),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.3333333333333333,False
+Sst (gaba),[set] Reactome_2022:Disease R-HSA-1643685,0.4,False
+Sst (gaba),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.4,False
+Sst (gaba),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.4,False
+Sst (gaba),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.3333333333333333,False
+Sst (gaba),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+Sst (gaba),Vip (gaba),0.5666666666666667,False
+Sst (gaba),Sncg (gaba),0.5333333333333333,False
+Sst (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.4666666666666667,False
+Sst (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.4666666666666667,False
+Sst (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),0.3333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.5333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),Lamp5 (gaba),0.6,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[class] glut up,0.6,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[class] gaba up,0.7333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.4,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),Pax6 (gaba),0.7,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.36666666666666664,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.4,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),L5 IT (glut),0.4666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.7666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[class] gaba down,0.8666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),Pvalb (gaba),0.6,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.4,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.3333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] Reactome_2022:Disease R-HSA-1643685,0.7333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6333333333333333,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.5,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),Vip (gaba),0.9666666666666667,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),Sncg (gaba),0.7,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Cellular_Component_2023:Nucleus (GO:0005634),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),Lamp5 (gaba),0.7333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[class] glut up,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[class] gaba up,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.4,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),Pax6 (gaba),0.8,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),L5 IT (glut),0.6333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.8,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[class] gaba down,0.8666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),Pvalb (gaba),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.5,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] Reactome_2022:Disease R-HSA-1643685,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.8666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),Vip (gaba),0.9666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),Sncg (gaba),0.8,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Protein Phosphorylation (GO:0001932),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),Lamp5 (gaba),0.6666666666666666,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[class] glut up,0.6,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[class] gaba up,0.8,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5333333333333333,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.4,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),Pax6 (gaba),0.7,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.36666666666666664,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.3333333333333333,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),L5 IT (glut),0.4666666666666667,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.7333333333333333,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[class] gaba down,0.8333333333333334,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),Pvalb (gaba),0.6333333333333333,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.4,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.4,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] Reactome_2022:Disease R-HSA-1643685,0.6666666666666666,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.7,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.36666666666666664,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),Vip (gaba),0.9666666666666667,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),Sncg (gaba),0.7666666666666667,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Cellular_Component_2023:Intracellular Membrane-Bounded Organelle (GO:0043231),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8,False
+Lamp5 (gaba),[class] glut up,0.4666666666666667,False
+Lamp5 (gaba),[class] gaba up,0.6,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.5,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.26666666666666666,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.36666666666666664,False
+Lamp5 (gaba),Pax6 (gaba),0.7333333333333333,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.3,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.4,False
+Lamp5 (gaba),L5 IT (glut),0.26666666666666666,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5666666666666667,False
+Lamp5 (gaba),[class] gaba down,0.8,False
+Lamp5 (gaba),Pvalb (gaba),0.5333333333333333,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.3333333333333333,False
+Lamp5 (gaba),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+Lamp5 (gaba),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+Lamp5 (gaba),[set] Reactome_2022:Disease R-HSA-1643685,0.5,False
+Lamp5 (gaba),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6666666666666666,False
+Lamp5 (gaba),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5333333333333333,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+Lamp5 (gaba),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.36666666666666664,False
+Lamp5 (gaba),Vip (gaba),0.8666666666666667,False
+Lamp5 (gaba),Sncg (gaba),0.6333333333333333,False
+Lamp5 (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6333333333333333,False
+Lamp5 (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6333333333333333,False
+Lamp5 (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[class] glut up,[class] gaba up,0.7333333333333333,False
+[class] glut up,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.4666666666666667,False
+[class] glut up,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.26666666666666666,False
+[class] glut up,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.4,False
+[class] glut up,Pax6 (gaba),0.7333333333333333,False
+[class] glut up,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.3,False
+[class] glut up,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.4,False
+[class] glut up,L5 IT (glut),0.36666666666666664,False
+[class] glut up,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5666666666666667,False
+[class] glut up,[class] gaba down,0.7333333333333333,False
+[class] glut up,Pvalb (gaba),0.5666666666666667,False
+[class] glut up,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.4,False
+[class] glut up,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.43333333333333335,False
+[class] glut up,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5,False
+[class] glut up,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5,False
+[class] glut up,[set] Reactome_2022:Disease R-HSA-1643685,0.6,False
+[class] glut up,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.5666666666666667,False
+[class] glut up,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5666666666666667,False
+[class] glut up,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+[class] glut up,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5,False
+[class] glut up,Vip (gaba),0.9666666666666667,False
+[class] glut up,Sncg (gaba),0.7666666666666667,False
+[class] glut up,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6666666666666666,False
+[class] glut up,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6666666666666666,False
+[class] glut up,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8,False
+[class] gaba up,[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),0.43333333333333335,False
+[class] gaba up,[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.26666666666666666,False
+[class] gaba up,[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.23333333333333334,False
+[class] gaba up,Pax6 (gaba),0.6666666666666666,False
+[class] gaba up,[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.2,False
+[class] gaba up,[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.23333333333333334,False
+[class] gaba up,L5 IT (glut),0.36666666666666664,False
+[class] gaba up,[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.4,False
+[class] gaba up,[class] gaba down,0.7333333333333333,False
+[class] gaba up,Pvalb (gaba),0.4666666666666667,False
+[class] gaba up,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3,False
+[class] gaba up,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.23333333333333334,False
+[class] gaba up,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5,False
+[class] gaba up,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5,False
+[class] gaba up,[set] Reactome_2022:Disease R-HSA-1643685,0.5333333333333333,False
+[class] gaba up,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[class] gaba up,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6333333333333333,False
+[class] gaba up,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.3,False
+[class] gaba up,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.3333333333333333,False
+[class] gaba up,Vip (gaba),0.8333333333333334,False
+[class] gaba up,Sncg (gaba),0.6666666666666666,False
+[class] gaba up,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6666666666666666,False
+[class] gaba up,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6666666666666666,False
+[class] gaba up,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),0.3,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.36666666666666664,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),Pax6 (gaba),0.7333333333333333,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),L5 IT (glut),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[class] gaba down,0.7,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),Pvalb (gaba),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.4,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.4,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.4,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] Reactome_2022:Disease R-HSA-1643685,0.5333333333333333,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5333333333333333,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),Vip (gaba),0.8666666666666667,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),Sncg (gaba),0.7,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6,False
+[set] GO_Biological_Process_2023:Protein Modification Process (GO:0036211),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),0.6,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),Pax6 (gaba),0.7666666666666667,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.6333333333333333,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),L5 IT (glut),0.6,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.7666666666666667,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[class] gaba down,0.8666666666666667,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),Pvalb (gaba),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.6,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6333333333333333,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6333333333333333,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] Reactome_2022:Disease R-HSA-1643685,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.7,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.7,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.7,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),Vip (gaba),0.8666666666666667,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),Sncg (gaba),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Biological_Process_2023:Modulation Of Chemical Synaptic Transmission (GO:0050804),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),Pax6 (gaba),0.7666666666666667,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),L5 IT (glut),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.7666666666666667,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[class] gaba down,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),Pvalb (gaba),0.5,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.36666666666666664,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] Reactome_2022:Disease R-HSA-1643685,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6666666666666666,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.6,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),Vip (gaba),0.9333333333333333,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),Sncg (gaba),0.8,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Positive Regulation Of DNA-templated Transcription (GO:0045893),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),0.26666666666666666,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.23333333333333334,False
+Pax6 (gaba),L5 IT (glut),0.26666666666666666,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.4,False
+Pax6 (gaba),[class] gaba down,0.5333333333333333,False
+Pax6 (gaba),Pvalb (gaba),0.3,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.36666666666666664,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.26666666666666666,False
+Pax6 (gaba),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.43333333333333335,False
+Pax6 (gaba),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.43333333333333335,False
+Pax6 (gaba),[set] Reactome_2022:Disease R-HSA-1643685,0.36666666666666664,False
+Pax6 (gaba),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.5,False
+Pax6 (gaba),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+Pax6 (gaba),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.3333333333333333,False
+Pax6 (gaba),Vip (gaba),0.6666666666666666,False
+Pax6 (gaba),Sncg (gaba),0.5666666666666667,False
+Pax6 (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6,False
+Pax6 (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6,False
+Pax6 (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6666666666666666,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),0.2,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),L5 IT (glut),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[class] gaba down,0.8,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),Pvalb (gaba),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.36666666666666664,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] Reactome_2022:Disease R-HSA-1643685,0.7333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6666666666666666,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.5,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),Vip (gaba),1.0,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),Sncg (gaba),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Cell Population Proliferation (GO:0042127),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),L5 IT (glut),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[class] gaba down,0.8666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),Pvalb (gaba),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.4,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] Reactome_2022:Disease R-HSA-1643685,0.7,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4666666666666667,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),Vip (gaba),0.9333333333333333,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),Sncg (gaba),0.6666666666666666,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Biological_Process_2023:Negative Regulation Of Cell Population Proliferation (GO:0008285),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8,False
+L5 IT (glut),[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),0.6,False
+L5 IT (glut),[class] gaba down,0.7666666666666667,False
+L5 IT (glut),Pvalb (gaba),0.5666666666666667,False
+L5 IT (glut),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.43333333333333335,False
+L5 IT (glut),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.4,False
+L5 IT (glut),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5666666666666667,False
+L5 IT (glut),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5666666666666667,False
+L5 IT (glut),[set] Reactome_2022:Disease R-HSA-1643685,0.7,False
+L5 IT (glut),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7,False
+L5 IT (glut),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6666666666666666,False
+L5 IT (glut),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4666666666666667,False
+L5 IT (glut),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5666666666666667,False
+L5 IT (glut),Vip (gaba),0.8333333333333334,False
+L5 IT (glut),Sncg (gaba),0.7333333333333333,False
+L5 IT (glut),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6666666666666666,False
+L5 IT (glut),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6666666666666666,False
+L5 IT (glut),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[class] gaba down,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),Pvalb (gaba),0.5333333333333333,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.3,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.26666666666666666,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] Reactome_2022:Disease R-HSA-1643685,0.4666666666666667,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5666666666666667,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.36666666666666664,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.43333333333333335,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),Vip (gaba),0.8333333333333334,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),Sncg (gaba),0.6333333333333333,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5666666666666667,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5666666666666667,False
+[set] GO_Biological_Process_2023:Dephosphorylation (GO:0016311),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6,False
+[class] gaba down,Pvalb (gaba),0.36666666666666664,False
+[class] gaba down,[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.23333333333333334,False
+[class] gaba down,[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.2,False
+[class] gaba down,[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.43333333333333335,False
+[class] gaba down,[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.43333333333333335,False
+[class] gaba down,[set] Reactome_2022:Disease R-HSA-1643685,0.26666666666666666,False
+[class] gaba down,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.4666666666666667,False
+[class] gaba down,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.36666666666666664,False
+[class] gaba down,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.3,False
+[class] gaba down,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.26666666666666666,False
+[class] gaba down,Vip (gaba),0.8333333333333334,False
+[class] gaba down,Sncg (gaba),0.5666666666666667,False
+[class] gaba down,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5,False
+[class] gaba down,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5,False
+[class] gaba down,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6333333333333333,False
+Pvalb (gaba),[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),0.4666666666666667,False
+Pvalb (gaba),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.43333333333333335,False
+Pvalb (gaba),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5333333333333333,False
+Pvalb (gaba),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5333333333333333,False
+Pvalb (gaba),[set] Reactome_2022:Disease R-HSA-1643685,0.4666666666666667,False
+Pvalb (gaba),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.5666666666666667,False
+Pvalb (gaba),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.5,False
+Pvalb (gaba),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4,False
+Pvalb (gaba),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5333333333333333,False
+Pvalb (gaba),Vip (gaba),0.6666666666666666,False
+Pvalb (gaba),Sncg (gaba),0.6,False
+Pvalb (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6333333333333333,False
+Pvalb (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6333333333333333,False
+Pvalb (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),0.5,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.6,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.6,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] Reactome_2022:Disease R-HSA-1643685,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.8,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),Vip (gaba),0.8333333333333334,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),Sncg (gaba),0.8,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.9,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.9,False
+[set] GO_Biological_Process_2023:Nervous System Development (GO:0007399),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.9,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),0.5,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.5,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] Reactome_2022:Disease R-HSA-1643685,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.5666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.6,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),Vip (gaba),0.9,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),Sncg (gaba),0.7666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7,False
+[set] GO_Biological_Process_2023:Regulation Of Transcription By RNA Polymerase II (GO:0006357),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),0.0,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] Reactome_2022:Disease R-HSA-1643685,0.5,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6333333333333333,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.43333333333333335,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),Vip (gaba),0.7333333333333333,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),Sncg (gaba),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6,False
+[set] GO_Cellular_Component_2023:Golgi Membrane (GO:0000139),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] Reactome_2022:Disease R-HSA-1643685,0.5,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.6,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.6333333333333333,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.43333333333333335,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.5,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),Vip (gaba),0.7333333333333333,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),Sncg (gaba),0.5666666666666667,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6,False
+[set] GO_Cellular_Component_2023:Bounding Membrane Of Organelle (GO:0098588),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,0.43333333333333335,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.4666666666666667,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.4,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.3,False
+[set] Reactome_2022:Disease R-HSA-1643685,Vip (gaba),0.8666666666666667,False
+[set] Reactome_2022:Disease R-HSA-1643685,Sncg (gaba),0.6333333333333333,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6333333333333333,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6333333333333333,False
+[set] Reactome_2022:Disease R-HSA-1643685,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,0.3333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.3333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.3333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,Vip (gaba),0.8333333333333334,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,Sncg (gaba),0.5333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.5333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.5333333333333333,False
+[set] Reactome_2022:Metabolism Of Proteins R-HSA-392499,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6666666666666666,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),0.3,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.36666666666666664,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,Vip (gaba),0.7,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,Sncg (gaba),0.5666666666666667,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,[set] Reactome_2022:Axon Guidance R-HSA-422475,0.6333333333333333,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.6333333333333333,False
+[set] Reactome_2022:Post-translational Protein Modification R-HSA-597592,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.7333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),0.4,False
+[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),Vip (gaba),0.8666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),Sncg (gaba),0.6333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7333333333333333,False
+[set] GO_Biological_Process_2023:Regulation Of ERK1 And ERK2 Cascade (GO:0070372),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8333333333333334,False
+[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),Vip (gaba),0.8333333333333334,False
+[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),Sncg (gaba),0.7,False
+[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.7666666666666667,False
+[set] GO_Biological_Process_2023:Regulation Of DNA-templated Transcription (GO:0006355),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.8666666666666667,False
+Vip (gaba),Sncg (gaba),0.43333333333333335,False
+Vip (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.43333333333333335,False
+Vip (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.43333333333333335,False
+Vip (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.4,False
+Sncg (gaba),[set] Reactome_2022:Axon Guidance R-HSA-422475,0.4666666666666667,False
+Sncg (gaba),[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.4666666666666667,False
+Sncg (gaba),[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.6,False
+[set] Reactome_2022:Axon Guidance R-HSA-422475,[set] Reactome_2022:Nervous System Development R-HSA-9675108,0.0,False
+[set] Reactome_2022:Axon Guidance R-HSA-422475,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.5666666666666667,False
+[set] Reactome_2022:Nervous System Development R-HSA-9675108,[set] Reactome_2022:Developmental Biology R-HSA-1266738,0.5666666666666667,False

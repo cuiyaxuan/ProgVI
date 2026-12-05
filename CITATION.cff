@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use ProgVI, please cite the article below."
+title: "ProgVI"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Cui
+    given-names: Yaxuan
+  - family-names: Yan
+    given-names: Jingwen
+    email: jingyan@iu.edu
+repository-code: "https://github.com/cuiyaxuan/ProgVI"
+preferred-citation:
+  type: article
+  title: "Two-axis disease time maps neuronal expression changes to tau progression in Alzheimer's disease"
+  authors:
+    - family-names: Cui
+      given-names: Yaxuan
+    - family-names: Yan
+      given-names: Jingwen
+  journal: "[journal]"
+  year: 2026

@@ -1,0 +1,10 @@
+# conda env create -f environment.yml && conda activate progvi
+# For a GPU, install the PyTorch build that matches your CUDA version first (https://pytorch.org), then pip install -e .
+name: progvi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -e .[all]

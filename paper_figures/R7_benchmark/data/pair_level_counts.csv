@@ -1,0 +1,10 @@
+method,pairs_tested,pairs_discovered
+pb_casecontrol,80456,0
+pb_braak,80456,5
+pb_thal,80456,3
+pb_stagescore,80456,9
+pb_cps,80456,23
+progvi_tau,80456,93
+progvi_tau_post,80456,115
+cell_casecontrol,79831,38761
+progvi_paper,79928,92

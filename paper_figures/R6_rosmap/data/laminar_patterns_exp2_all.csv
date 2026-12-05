@@ -1,0 +1,526 @@
+gene,n_changed_layers,layers,direction,min_q,t50_by_layer,delta_end_by_layer,pattern,order_slope,order_ci_lo,order_ci_hi,amplitude_slope,seaad_core,in_merfish_panel
+NGB,1,deep,up,0.0002410263486558,deep:2.72,deep:0.39,single layer (deep),,,,,,False
+AADACL2-AS1,1,deep,down,0.0008073855009486,deep:3.75,deep:-0.56,single layer (deep),,,,,,False
+PHLDB2,1,deep,down,0.0011450865550031,deep:3.62,deep:-0.42,single layer (deep),,,,,,False
+WSCD1,1,deep,up,0.0015603639544906,deep:4.28,deep:0.26,single layer (deep),,,,,,False
+C22orf34,1,deep,down,0.0018809523341228,deep:4.11,deep:-0.46,single layer (deep),,,,,,False
+KCNMB3,1,deep,up,0.0024304835359722,deep:3.96,deep:0.15,single layer (deep),,,,,,False
+NPTX2,1,deep,down,0.0025194747290509,deep:4.12,deep:-0.47,single layer (deep),,,,,down,False
+RSPO3,1,deep,up,0.0038958134377869,deep:1.97,deep:0.32,single layer (deep),,,,,,False
+PTCHD1-AS,1,deep,down,0.0042500740679875,deep:3.22,deep:-0.18,single layer (deep),,,,,,False
+ANKRD30A,1,deep,up,0.0047636538214333,deep:3.19,deep:0.50,single layer (deep),,,,,,False
+SPR,1,deep,up,0.0078325228568504,deep:3.58,deep:0.32,single layer (deep),,,,,,False
+NXN,1,deep,up,0.0080967150118061,deep:4.35,deep:0.24,single layer (deep),,,,,,False
+MPZ,1,deep,down,0.0092472677008584,deep:3.44,deep:-0.26,single layer (deep),,,,,,False
+RTP5,1,deep,up,0.0098505173906476,deep:1.63,deep:0.56,single layer (deep),,,,,,False
+TMTC4,1,deep,down,0.0112730996981126,deep:3.55,deep:-0.23,single layer (deep),,,,,,False
+FAM229A,1,deep,up,0.0118609585433174,deep:3.18,deep:0.23,single layer (deep),,,,,,False
+SYTL1,1,deep,up,0.0124497965495892,deep:4.39,deep:0.32,single layer (deep),,,,,,False
+PIWIL2,1,deep,down,0.0141687914611098,deep:3.59,deep:-0.31,single layer (deep),,,,,,False
+FAM198B-AS1,1,deep,down,0.0144294516378063,deep:2.56,deep:-0.39,single layer (deep),,,,,,False
+KCNMB2-AS1,1,deep,down,0.0144294516378063,deep:4.54,deep:-0.25,single layer (deep),,,,,,False
+PLCB4,1,deep,up,0.0151731760293039,deep:4.04,deep:0.13,single layer (deep),,,,,,False
+UBASH3B,1,deep,down,0.0151731760293039,deep:3.94,deep:-0.18,single layer (deep),,,,,,False
+CASKIN2,1,deep,up,0.0154805796285701,deep:4.03,deep:0.30,single layer (deep),,,,,,False
+HIST1H2AC,1,deep,up,0.0154805796285701,deep:3.65,deep:0.33,single layer (deep),,,,,,False
+C19orf57,1,deep,down,0.0155301990422777,deep:2.96,deep:-0.23,single layer (deep),,,,,,False
+NT5DC2,1,deep,up,0.0156854084755201,deep:4.19,deep:0.31,single layer (deep),,,,,,False
+HRK,1,deep,down,0.0159650226013832,deep:1.87,deep:-0.29,single layer (deep),,,,,,False
+ART3,1,deep,up,0.0167101015390176,deep:3.96,deep:0.29,single layer (deep),,,,,,False
+HRH3,1,deep,up,0.0172576247361443,deep:4.22,deep:0.17,single layer (deep),,,,,,False
+NFATC2,1,deep,down,0.0172576247361443,deep:3.19,deep:-0.39,single layer (deep),,,,,,False
+TNFRSF19,1,deep,up,0.0172576247361443,deep:3.18,deep:0.17,single layer (deep),,,,,,False
+CHI3L1,1,deep,down,0.0177855785720334,deep:3.94,deep:-0.39,single layer (deep),,,,,,False
+COL13A1,1,deep,down,0.0179561725897349,deep:4.10,deep:-0.44,single layer (deep),,,,,,False
+HTR4,1,deep,down,0.0182329708756473,deep:3.56,deep:-0.17,single layer (deep),,,,,,False
+PAPPA,1,deep,down,0.0183299994325533,deep:4.05,deep:-0.34,single layer (deep),,,,,,False
+A2ML1-AS1,1,deep,down,0.018369958807301,deep:3.90,deep:-0.18,single layer (deep),,,,,,False
+HSPB3,1,deep,down,0.018369958807301,deep:4.37,deep:-0.34,single layer (deep),,,,,,False
+VGF,1,deep,down,0.0200116161499169,deep:3.87,deep:-0.32,single layer (deep),,,,,,False
+TMEM144,1,deep,down,0.0201986124947175,deep:2.78,deep:-0.17,single layer (deep),,,,,,False
+SKAP1,1,deep,down,0.0213474768283423,deep:3.25,deep:-0.42,single layer (deep),,,,,,False
+NBEAL2,1,deep,up,0.0216819389578461,deep:2.51,deep:0.25,single layer (deep),,,,,,False
+VWA7,1,deep,down,0.0218838916887323,deep:4.16,deep:-0.32,single layer (deep),,,,,,False
+CARD18,1,deep,down,0.022067999079232,deep:4.30,deep:-0.38,single layer (deep),,,,,,False
+YIPF7,1,deep,up,0.0226583396040294,deep:3.10,deep:0.19,single layer (deep),,,,,,False
+CD74,1,deep,up,0.0230393193987443,deep:2.73,deep:0.33,single layer (deep),,,,,,True
+TARID,1,deep,down,0.0253704722887985,deep:3.59,deep:-0.26,single layer (deep),,,,,,False
+PLOD2,1,deep,up,0.0253787349385424,deep:3.76,deep:0.11,single layer (deep),,,,,,False
+CRISPLD2,1,deep,down,0.0259474836307441,deep:3.49,deep:-0.21,single layer (deep),,,,,,False
+NFIL3,1,deep,up,0.0275222423343042,deep:3.78,deep:0.16,single layer (deep),,,,,,False
+PMEPA1,1,deep,up,0.0275222423343042,deep:2.69,deep:0.18,single layer (deep),,,,,,False
+MROH7,1,deep,down,0.0284023631811708,deep:2.61,deep:-0.22,single layer (deep),,,,,,False
+XRCC4,1,deep,down,0.0298824621548496,deep:4.38,deep:-0.11,single layer (deep),,,,,,False
+ADAMTSL1,1,deep,down,0.0309964928779808,deep:2.90,deep:-0.21,single layer (deep),,,,,,True
+NCKAP5,1,deep,down,0.0331552579262156,deep:3.35,deep:-0.14,single layer (deep),,,,,,False
+SOX5,1,deep,up,0.0331552579262156,deep:3.49,deep:0.11,single layer (deep),,,,,,False
+EFCAB5,1,deep,up,0.033489343769647,deep:3.70,deep:0.16,single layer (deep),,,,,,False
+CD99,1,deep,up,0.0338573043082973,deep:2.71,deep:0.28,single layer (deep),,,,,,False
+ABTB2,1,deep,down,0.0339063813769244,deep:2.01,deep:-0.32,single layer (deep),,,,,,False
+SATB1,1,deep,up,0.0347083669290596,deep:1.92,deep:0.17,single layer (deep),,,,,,False
+DIAPH2-AS1,1,deep,down,0.035375734247942,deep:3.72,deep:-0.30,single layer (deep),,,,,,False
+ACSS3,1,deep,down,0.0353782424282466,deep:4.59,deep:-0.14,single layer (deep),,,,,,False
+SEMA3F,1,deep,up,0.0357461973679447,deep:3.66,deep:0.26,single layer (deep),,,,,,False
+LAMC3,1,deep,down,0.0362782185435213,deep:2.80,deep:-0.33,single layer (deep),,,,,,False
+ADAMTS17,1,deep,up,0.0363721667894389,deep:3.68,deep:0.25,single layer (deep),,,,,,False
+DSCAS,1,deep,down,0.0369785759584432,deep:3.99,deep:-0.40,single layer (deep),,,,,,False
+EFCAB3,1,deep,down,0.0378078164313303,deep:2.79,deep:-0.42,single layer (deep),,,,,,False
+BCOR,1,deep,up,0.0381412131660261,deep:3.85,deep:0.10,single layer (deep),,,,,,False
+MIR4435-2HG,1,deep,down,0.0385660334166629,deep:3.92,deep:-0.12,single layer (deep),,,,,,False
+STXBP2,1,deep,up,0.0389903045542502,deep:1.57,deep:0.36,single layer (deep),,,,,,False
+BACH2,1,deep,down,0.0416538231171439,deep:3.46,deep:-0.16,single layer (deep),,,,,,False
+CNBD1,1,deep,down,0.0422507381076765,deep:3.58,deep:-0.34,single layer (deep),,,,,,False
+RFLNB,1,deep,up,0.0425493739171183,deep:4.09,deep:0.26,single layer (deep),,,,,,False
+PKD2L1,1,deep,down,0.0426111694239589,deep:2.57,deep:-0.27,single layer (deep),,,,,,False
+ACOXL,1,deep,down,0.0428626238021405,deep:3.95,deep:-0.36,single layer (deep),,,,,,False
+CPQ,1,deep,down,0.0428626238021405,deep:4.18,deep:-0.15,single layer (deep),,,,,,False
+MKNK2,1,deep,up,0.0431676969059836,deep:4.11,deep:0.11,single layer (deep),,,,,,False
+LBH,1,deep,down,0.0435433658508654,deep:3.52,deep:-0.30,single layer (deep),,,,,,False
+MAFK,1,deep,down,0.044848869550656,deep:3.98,deep:-0.14,single layer (deep),,,,,,False
+ARMC4,1,deep,down,0.0449518834343719,deep:3.84,deep:-0.27,single layer (deep),,,,,,False
+LRRC63,1,deep,up,0.0450639915076642,deep:3.08,deep:0.29,single layer (deep),,,,,,False
+NKAIN3,1,deep,down,0.0451513995688707,deep:3.46,deep:-0.18,single layer (deep),,,,,,False
+EPS8,1,deep,up,0.0454178205408449,deep:1.65,deep:0.20,single layer (deep),,,,,,False
+SOX4,1,deep,up,0.0455918891349427,deep:4.26,deep:0.21,single layer (deep),,,,,,False
+GNG12-AS1,1,deep,down,0.045921930824469,deep:4.24,deep:-0.32,single layer (deep),,,,,,False
+RIOX1,1,deep,up,0.045921930824469,deep:1.46,deep:0.27,single layer (deep),,,,,,False
+RASEF,1,deep,up,0.046085419950024,deep:3.80,deep:0.40,single layer (deep),,,,,,False
+GAL3ST1,1,deep,down,0.0468948566171953,deep:2.00,deep:-0.31,single layer (deep),,,,,,False
+HSD17B12,1,deep,down,0.0468948566171953,deep:4.21,deep:-0.10,single layer (deep),,,,,,False
+KCNN2,1,deep,down,0.0469935003576822,deep:3.15,deep:-0.12,single layer (deep),,,,,down,False
+PKHD1,1,deep,up,0.049380272899848,deep:4.11,deep:0.20,single layer (deep),,,,,,False
+CACNG5,1,deep,down,0.0497987127397519,deep:3.05,deep:-0.35,single layer (deep),,,,,,False
+LDLRAP1,1,deep,up,0.0497987127397519,deep:3.01,deep:0.16,single layer (deep),,,,,,False
+PECAM1,1,deep,up,0.0497987127397519,deep:3.50,deep:0.19,single layer (deep),,,,,,False
+ZNF205,1,deep,up,0.0497987127397519,deep:4.12,deep:0.18,single layer (deep),,,,,,False
+CHRM5,1,deep,down,0.0509090455811312,deep:3.75,deep:-0.23,single layer (deep),,,,,,False
+PAFAH1B3,1,deep,up,0.0509090455811312,deep:2.86,deep:0.13,single layer (deep),,,,,,False
+FAM71E1,1,deep,down,0.0524781561016467,deep:3.21,deep:-0.26,single layer (deep),,,,,,False
+PRDM5,1,deep,down,0.0524781561016467,deep:3.74,deep:-0.11,single layer (deep),,,,,,False
+AK8,1,deep,down,0.0525924578119865,deep:3.10,deep:-0.28,single layer (deep),,,,,,False
+PLEKHG1,1,deep,down,0.0538069069511432,deep:3.91,deep:-0.17,single layer (deep),,,,,,False
+DOCK1,1,deep,down,0.054031479739781,deep:2.10,deep:-0.23,single layer (deep),,,,,,False
+AFF2,1,deep,up,0.0548650777129996,deep:3.30,deep:0.15,single layer (deep),,,,,,False
+RASGEF1B,1,deep,down,0.0552663948270073,deep:4.38,deep:-0.18,single layer (deep),,,,,,False
+Z68323.1,1,deep,down,0.0557727813763682,deep:3.69,deep:-0.21,single layer (deep),,,,,,False
+CRH,1,deep,down,0.0566678910804401,deep:4.35,deep:-0.51,single layer (deep),,,,,,False
+ADRA2A,1,deep,up,0.0567042420985382,deep:4.33,deep:0.25,single layer (deep),,,,,,False
+TYRP1,1,deep,down,0.0567258050960607,deep:3.65,deep:-0.22,single layer (deep),,,,,,False
+ADPRHL2,1,deep,up,0.0592469936003242,deep:1.94,deep:0.16,single layer (deep),,,,,,False
+VWC2,1,deep,down,0.0614506950498765,deep:3.83,deep:-0.13,single layer (deep),,,,,,False
+AF123462.1,1,deep,up,0.061451256710452,deep:2.76,deep:0.24,single layer (deep),,,,,,False
+PPP1R1C,1,deep,down,0.0623027113129113,deep:4.07,deep:-0.25,single layer (deep),,,,,,False
+CCDC122,1,deep,down,0.0628274556684094,deep:3.75,deep:-0.19,single layer (deep),,,,,,False
+ABCC9,1,deep,down,0.0634743251979053,deep:2.86,deep:-0.10,single layer (deep),,,,,,False
+RPUSD1,1,deep,up,0.0634743251979053,deep:1.89,deep:0.22,single layer (deep),,,,,,False
+PBX3,1,deep,up,0.0635696965160587,deep:3.37,deep:0.12,single layer (deep),,,,,,False
+KRT17,1,deep,up,0.0647175505450504,deep:2.79,deep:0.24,single layer (deep),,,,,,False
+KIT,1,deep,up,0.0653950841043424,deep:3.82,deep:0.31,single layer (deep),,,,,,False
+RCSD1,1,deep,down,0.0653950841043424,deep:3.33,deep:-0.23,single layer (deep),,,,,,False
+HIST1H2BE,1,deep,up,0.0656774885225575,deep:2.78,deep:0.17,single layer (deep),,,,,,False
+KCNQ1OT1,1,deep,down,0.0656774885225575,deep:3.93,deep:-0.14,single layer (deep),,,,,,False
+BAZ1A,1,deep,down,0.0679698639243229,deep:4.54,deep:-0.12,single layer (deep),,,,,,False
+ZDHHC22,1,deep,up,0.0679698639243229,deep:2.45,deep:0.22,single layer (deep),,,,,,False
+ECHDC2,1,deep,down,0.0680673189628952,deep:2.24,deep:-0.18,single layer (deep),,,,,,False
+LIFR-AS1,1,deep,down,0.0681327733820042,deep:4.57,deep:-0.15,single layer (deep),,,,,,False
+PAH,1,deep,down,0.0696762757500263,deep:3.07,deep:-0.15,single layer (deep),,,,,,False
+C4orf45,1,deep,down,0.069749965796148,deep:3.88,deep:-0.17,single layer (deep),,,,,,False
+C8orf34,1,deep,down,0.069749965796148,deep:4.47,deep:-0.10,single layer (deep),,,,,,False
+SMIM15,1,deep,up,0.0700195015132836,deep:2.49,deep:0.19,single layer (deep),,,,,,False
+NEB,1,deep,up,0.0712751685889201,deep:2.85,deep:0.18,single layer (deep),,,,,,False
+EFCAB13,1,deep,down,0.0721356903100822,deep:3.81,deep:-0.15,single layer (deep),,,,,,False
+THAP10,1,deep,up,0.0721356903100822,deep:2.73,deep:0.19,single layer (deep),,,,,,False
+MYOF,1,deep,down,0.0745642326810978,deep:2.17,deep:-0.42,single layer (deep),,,,,,False
+ADGRD1,1,deep,down,0.0746082467651943,deep:2.99,deep:-0.22,single layer (deep),,,,,,False
+ADAMTS9,1,deep,down,0.0746706761145584,deep:4.25,deep:-0.22,single layer (deep),,,,,,False
+SCART1,1,deep,down,0.0747695022954408,deep:3.94,deep:-0.23,single layer (deep),,,,,,False
+INAFM2,1,deep,up,0.0767381335514655,deep:1.88,deep:0.18,single layer (deep),,,,,,False
+ATP6V1C2,1,deep,down,0.0771269557128254,deep:3.88,deep:-0.14,single layer (deep),,,,,,False
+LONRF3,1,deep,up,0.0771269557128254,deep:3.50,deep:0.19,single layer (deep),,,,,,False
+CKMT2,1,deep,down,0.0772342435275152,deep:3.85,deep:-0.20,single layer (deep),,,,,,False
+DDIT4,1,deep,up,0.0776240815352242,deep:3.62,deep:0.15,single layer (deep),,,,,,False
+PXN-AS1,1,deep,down,0.0776240815352242,deep:2.86,deep:-0.21,single layer (deep),,,,,,False
+IGFBP3,1,deep,up,0.0776242919369147,deep:1.95,deep:0.24,single layer (deep),,,,,,False
+LNCSRLR,1,deep,up,0.080120281096156,deep:1.83,deep:0.18,single layer (deep),,,,,,False
+LYVE1,1,deep,down,0.0802023390032675,deep:4.33,deep:-0.37,single layer (deep),,,,,,False
+ACKR1,1,deep,up,0.0812884613299064,deep:3.11,deep:0.15,single layer (deep),,,,,,False
+SLC12A8,1,deep,down,0.0827096463817884,deep:3.92,deep:-0.12,single layer (deep),,,,,,False
+CCDC148-AS1,1,deep,down,0.0830987319290936,deep:3.92,deep:-0.22,single layer (deep),,,,,,False
+PPP1R9B,1,deep,up,0.0830987319290936,deep:1.75,deep:0.24,single layer (deep),,,,,,False
+GRAMD2A,1,deep,up,0.0843950659554547,deep:3.61,deep:0.17,single layer (deep),,,,,,False
+NAALADL2,1,deep,down,0.0844493978984911,deep:4.54,deep:-0.11,single layer (deep),,,,,,False
+WFS1,1,deep,up,0.0844493978984911,deep:1.76,deep:0.23,single layer (deep),,,,,,False
+NR1D1,1,deep,up,0.0848485323010303,deep:3.19,deep:0.14,single layer (deep),,,,,,False
+ADAMTS19,1,deep,up,0.0861273915821113,deep:3.23,deep:0.13,single layer (deep),,,,,,False
+GRIN2D,1,deep,down,0.0861863602177321,deep:3.33,deep:-0.22,single layer (deep),,,,,,False
+COL4A4,1,deep,down,0.086822186924377,deep:3.36,deep:-0.15,single layer (deep),,,,,,False
+CASS4,1,deep,up,0.0869595268829692,deep:4.21,deep:0.28,single layer (deep),,,,,,False
+NTSR1,1,deep,down,0.0875237264495355,deep:2.82,deep:-0.25,single layer (deep),,,,,,False
+ABCA4,1,deep,down,0.08797925702406,deep:1.99,deep:-0.40,single layer (deep),,,,,,False
+SPAAR,1,deep,down,0.08797925702406,deep:4.40,deep:-0.18,single layer (deep),,,,,,False
+ZHX1,1,deep,up,0.08797925702406,deep:1.52,deep:0.14,single layer (deep),,,,,,False
+TRPC3,1,deep,down,0.0885487662638031,deep:3.81,deep:-0.16,single layer (deep),,,,,,False
+XRCC2,1,deep,down,0.0885487662638031,deep:4.02,deep:-0.23,single layer (deep),,,,,,False
+HRH1,1,deep,down,0.089236887477907,deep:3.84,deep:-0.20,single layer (deep),,,,,,False
+ZHX2,1,deep,down,0.089236887477907,deep:2.93,deep:-0.18,single layer (deep),,,,,,False
+PCP4,1,deep,down,0.0901350092847744,deep:3.50,deep:-0.21,single layer (deep),,,,,,False
+SAXO1,1,deep,down,0.0902871189264362,deep:3.51,deep:-0.19,single layer (deep),,,,,,False
+ECI1,1,deep,up,0.0907220429380351,deep:2.65,deep:0.12,single layer (deep),,,,,,False
+AQP9,1,deep,down,0.0911056408471802,deep:3.44,deep:-0.23,single layer (deep),,,,,,False
+COL24A1,1,deep,down,0.0914151300091842,deep:3.67,deep:-0.14,single layer (deep),,,,,,False
+COLEC10,1,deep,down,0.0914151300091842,deep:4.15,deep:-0.15,single layer (deep),,,,,,False
+FAT1,1,deep,down,0.0914151300091842,deep:2.79,deep:-0.15,single layer (deep),,,,,,False
+FER1L6-AS2,1,deep,down,0.0914151300091842,deep:3.40,deep:-0.13,single layer (deep),,,,,,False
+NHLH2,1,deep,up,0.0914151300091842,deep:4.10,deep:0.24,single layer (deep),,,,,,False
+ZNF883,1,deep,down,0.0914151300091842,deep:3.87,deep:-0.11,single layer (deep),,,,,,False
+RNF113A,1,deep,up,0.0929809121671828,deep:1.69,deep:0.22,single layer (deep),,,,,,False
+RGS9,1,deep,up,0.0932563207665846,deep:2.73,deep:0.15,single layer (deep),,,,,,False
+ARSJ,1,deep,down,0.09343773483474,deep:2.55,deep:-0.16,single layer (deep),,,,,,False
+TRPT1,1,deep,down,0.0948163195070538,deep:3.97,deep:-0.10,single layer (deep),,,,,,False
+CARD11,1,deep,down,0.0957529229234306,deep:2.80,deep:-0.28,single layer (deep),,,,,,False
+DPP10-AS3,1,deep,down,0.0958968978466903,deep:3.82,deep:-0.21,single layer (deep),,,,,,False
+KCTD12,1,deep,up,0.0970152336041401,deep:1.85,deep:0.27,single layer (deep),,,,,,False
+RPS4Y1,1,deep,down,0.0970152336041401,deep:1.46,deep:-0.49,single layer (deep),,,,,,False
+KMO,1,deep,down,0.0972238557766368,deep:3.49,deep:-0.29,single layer (deep),,,,,,False
+MYO1E,1,deep,down,0.0972914040062911,deep:1.89,deep:-0.33,single layer (deep),,,,,,False
+SP110,1,deep,down,0.0972914040062911,deep:3.77,deep:-0.22,single layer (deep),,,,,,False
+TDRD9,1,deep,down,0.0972914040062911,deep:2.64,deep:-0.22,single layer (deep),,,,,,False
+LEMD1,1,deep,down,0.0978548247555179,deep:2.85,deep:-0.25,single layer (deep),,,,,,False
+AF038458.3,1,deep,up,0.0979789598256031,deep:3.22,deep:0.12,single layer (deep),,,,,,False
+FAS,1,deep,down,0.0984995584684769,deep:3.12,deep:-0.18,single layer (deep),,,,,,False
+TVP23C,1,deep,down,0.0987775670530013,deep:4.10,deep:-0.11,single layer (deep),,,,,,False
+FABP6,1,deep,down,0.0988728799928657,deep:1.62,deep:-0.24,single layer (deep),,,,,,False
+GALK1,1,deep,down,0.0996594097542053,deep:4.70,deep:-0.13,single layer (deep),,,,,,False
+PCDH9-AS2,1,deep,down,0.0999910832141196,deep:3.92,deep:-0.19,single layer (deep),,,,,,False
+CRB1,1,upper,down,9.476254945564769e-05,upper:3.80,upper:-0.27,single layer (upper),,,,,,False
+CREB3L2,1,upper,down,0.0001599752468791,upper:4.12,upper:-0.28,single layer (upper),,,,,,False
+SFRP2,1,upper,up,0.0002410263486558,upper:4.03,upper:0.50,single layer (upper),,,,,,False
+PTGES,1,upper,up,0.0007253015700147,upper:3.76,upper:0.44,single layer (upper),,,,,,False
+OR9Q1,1,upper,down,0.0016249813689252,upper:3.70,upper:-0.38,single layer (upper),,,,,,False
+PARP12,1,upper,down,0.0017851630805412,upper:2.80,upper:-0.40,single layer (upper),,,,,,False
+KCNS1,1,upper,up,0.0038842975168144,upper:3.09,upper:0.27,single layer (upper),,,,,,False
+ABCC4,1,upper,down,0.004624510794819,upper:3.04,upper:-0.23,single layer (upper),,,,,,False
+GPC6,1,upper,down,0.004766763307297,upper:4.22,upper:-0.23,single layer (upper),,,,,,False
+U95743.1,1,upper,down,0.0053539137901263,upper:4.02,upper:-0.42,single layer (upper),,,,,,False
+ACVR1C,1,upper,up,0.0057486929790954,upper:1.93,upper:0.21,single layer (upper),,,,,,False
+KCNA1,1,upper,up,0.0098267187049888,upper:2.83,upper:0.25,single layer (upper),,,,,,False
+ITPRIPL1,1,upper,up,0.0098699998064082,upper:3.54,upper:0.24,single layer (upper),,,,,,False
+MAML2,1,upper,up,0.0111901764099272,upper:3.52,upper:0.27,single layer (upper),,,,,,False
+ERN1,1,upper,down,0.0134479462714902,upper:2.87,upper:-0.19,single layer (upper),,,,,,False
+TMC1,1,upper,down,0.0141687914611098,upper:3.73,upper:-0.42,single layer (upper),,,,,,False
+PHACTR2,1,upper,up,0.0144045726409815,upper:3.92,upper:0.15,single layer (upper),,,,,,False
+NT5E,1,upper,down,0.0151731760293039,upper:3.21,upper:-0.22,single layer (upper),,,,,,False
+PDE4B,1,upper,down,0.0152330905194371,upper:3.01,upper:-0.13,single layer (upper),,,,,,True
+CDK15,1,upper,down,0.0155875151307223,upper:3.69,upper:-0.43,single layer (upper),,,,,,False
+MGAT2,1,upper,up,0.0159650226013832,upper:2.26,upper:0.31,single layer (upper),,,,,,False
+IQCM,1,upper,down,0.0172576247361443,upper:4.38,upper:-0.48,single layer (upper),,,,,,False
+GINS3,1,upper,down,0.0177855785720334,upper:3.55,upper:-0.31,single layer (upper),,,,,,False
+PLPP4,1,upper,down,0.0179561725897349,upper:3.94,upper:-0.37,single layer (upper),,,,,,False
+TMEM212-AS1,1,upper,down,0.018426291971722,upper:3.19,upper:-0.35,single layer (upper),,,,,,False
+SFT2D2,1,upper,up,0.0190919004279493,upper:3.65,upper:0.25,single layer (upper),,,,,,False
+TMEM159,1,upper,up,0.0203026473063604,upper:2.82,upper:0.29,single layer (upper),,,,,,False
+OPRK1,1,upper,up,0.0203980128797381,upper:2.49,upper:0.33,single layer (upper),,,,,,False
+SLA,1,upper,up,0.02150595786241,upper:3.64,upper:0.28,single layer (upper),,,,,,False
+REXO5,1,upper,down,0.0216819389578461,upper:4.00,upper:-0.20,single layer (upper),,,,,,False
+SPHKAP,1,upper,down,0.0224422076099821,upper:4.09,upper:-0.20,single layer (upper),,,,,,False
+ID2,1,upper,up,0.0226583396040294,upper:2.92,upper:0.21,single layer (upper),,,,,,False
+TTTY10,1,upper,down,0.0226583396040294,upper:3.08,upper:-0.39,single layer (upper),,,,,,False
+CPNE6,1,upper,down,0.0249393871246015,upper:4.36,upper:-0.19,single layer (upper),,,,,,False
+TNFRSF1A,1,upper,up,0.0253748809998385,upper:3.09,upper:0.17,single layer (upper),,,,,,False
+ARAP3,1,upper,down,0.0279410230033015,upper:4.16,upper:-0.32,single layer (upper),,,,,,False
+VLDLR-AS1,1,upper,down,0.0279410230033015,upper:2.76,upper:-0.11,single layer (upper),,,,,,False
+PRLR,1,upper,up,0.0282556051797088,upper:4.37,upper:0.39,single layer (upper),,,,,,False
+ADCYAP1,1,upper,down,0.0284023631811708,upper:3.67,upper:-0.28,single layer (upper),,,,,,False
+HEBP2,1,upper,up,0.0284023631811708,upper:3.26,upper:0.19,single layer (upper),,,,,,False
+LPP,1,upper,down,0.0301960683470217,upper:2.79,upper:-0.12,single layer (upper),,,,,,False
+GAS2L3,1,upper,up,0.0306516038486263,upper:4.40,upper:0.30,single layer (upper),,,,,,False
+TINAG,1,upper,down,0.0309964928779808,upper:3.98,upper:-0.19,single layer (upper),,,,,,False
+MAF1,1,upper,up,0.0312687010447197,upper:2.57,upper:0.23,single layer (upper),,,,,,False
+ZNF710-AS1,1,upper,down,0.0313570847923234,upper:4.16,upper:-0.15,single layer (upper),,,,,,False
+TGFA,1,upper,down,0.0326446189910123,upper:4.33,upper:-0.24,single layer (upper),,,,,,False
+MYOM1,1,upper,up,0.0327293091298076,upper:4.15,upper:0.18,single layer (upper),,,,,,False
+MYOT,1,upper,down,0.0335243959356674,upper:3.99,upper:-0.23,single layer (upper),,,,,,False
+GPR83,1,upper,up,0.0347267498553,upper:2.81,upper:0.26,single layer (upper),,,,,,False
+HCRTR2,1,upper,down,0.0347267498553,upper:3.85,upper:-0.26,single layer (upper),,,,,,False
+FNBP1L,1,upper,down,0.035232859138755,upper:4.16,upper:-0.17,single layer (upper),,,,,,False
+FOXQ1,1,upper,up,0.0354011974578394,upper:2.48,upper:0.27,single layer (upper),,,,,,False
+SLC22A8,1,upper,down,0.0356343095820885,upper:1.98,upper:-0.44,single layer (upper),,,,,,False
+SAMD3,1,upper,down,0.0357461973679447,upper:4.30,upper:-0.32,single layer (upper),,,,,,False
+NPHS1,1,upper,down,0.036225918593891,upper:4.43,upper:-0.31,single layer (upper),,,,,,False
+FOXF2,1,upper,up,0.0363721667894389,upper:2.96,upper:0.33,single layer (upper),,,,,,False
+TPRG1,1,upper,down,0.0365439930731858,upper:3.41,upper:-0.19,single layer (upper),,,,,,False
+NOL3,1,upper,down,0.0385120571276292,upper:3.84,upper:-0.14,single layer (upper),,,,,,False
+ZNF804A,1,upper,up,0.0385120571276292,upper:3.61,upper:0.12,single layer (upper),,,,,,True
+MAGEE2,1,upper,up,0.0389903045542502,upper:3.35,upper:0.27,single layer (upper),,,,,,False
+GALNT15,1,upper,down,0.0397053442052926,upper:4.02,upper:-0.19,single layer (upper),,,,,,False
+LXN,1,upper,down,0.0404974880678863,upper:3.75,upper:-0.26,single layer (upper),,,,,,False
+RAP2C-AS1,1,upper,down,0.0405300823515397,upper:2.83,upper:-0.17,single layer (upper),,,,,,False
+ADGRF5,1,upper,down,0.0425794354487255,upper:4.10,upper:-0.13,single layer (upper),,,,,,False
+NR4A3,1,upper,down,0.0431233454606515,upper:3.30,upper:-0.34,single layer (upper),,,,,,False
+CCDC196,1,upper,down,0.0452586856434316,upper:3.83,upper:-0.23,single layer (upper),,,,,,False
+BTN2A2,1,upper,up,0.0455918891349427,upper:2.92,upper:0.20,single layer (upper),,,,,,False
+LACTB2,1,upper,up,0.0458598072580112,upper:4.12,upper:0.15,single layer (upper),,,,,,False
+C1QTNF4,1,upper,up,0.0468948566171953,upper:2.78,upper:0.21,single layer (upper),,,,,,False
+NSMCE1,1,upper,down,0.0490192435241096,upper:3.13,upper:-0.16,single layer (upper),,,,,,False
+GNG7,1,upper,down,0.0497987127397519,upper:2.41,upper:-0.17,single layer (upper),,,,,,False
+TAPBPL,1,upper,down,0.054031479739781,upper:3.39,upper:-0.22,single layer (upper),,,,,,False
+ATP2C2,1,upper,down,0.0545354691763939,upper:2.65,upper:-0.25,single layer (upper),,,,,,False
+SLC6A9,1,upper,down,0.055006812316606,upper:3.01,upper:-0.18,single layer (upper),,,,,,False
+PAMR1,1,upper,down,0.0552907391926977,upper:3.03,upper:-0.25,single layer (upper),,,,,,False
+EDNRA,1,upper,down,0.0558750048029956,upper:3.05,upper:-0.33,single layer (upper),,,,,,False
+LPL,1,upper,down,0.0566678910804401,upper:3.55,upper:-0.24,single layer (upper),,,,,,False
+ZBTB6,1,upper,up,0.0569944441806182,upper:1.79,upper:0.18,single layer (upper),,,,,,False
+KCTD15,1,upper,down,0.0601104846796134,upper:4.25,upper:-0.18,single layer (upper),,,,,,False
+NDST1-AS1,1,upper,down,0.0601104846796134,upper:3.01,upper:-0.30,single layer (upper),,,,,,False
+CACHD1,1,upper,up,0.060956635899134,upper:3.18,upper:0.13,single layer (upper),,,,,,True
+PLA2G4A,1,upper,down,0.0614506950498765,upper:2.83,upper:-0.26,single layer (upper),,,,,,False
+GPR26,1,upper,up,0.0614986871937413,upper:4.17,upper:0.18,single layer (upper),,,,,,False
+MEGF10,1,upper,up,0.0634743251979053,upper:4.36,upper:0.17,single layer (upper),,,,,,False
+RAB3IP,1,upper,up,0.0634743251979053,upper:1.73,upper:0.13,single layer (upper),,,,,,False
+TESK2,1,upper,down,0.0634743251979053,upper:4.12,upper:-0.20,single layer (upper),,,,,,False
+KIF24,1,upper,down,0.0637533111582746,upper:4.46,upper:-0.19,single layer (upper),,,,,,False
+ZSWIM4,1,upper,down,0.0638107628591519,upper:3.83,upper:-0.14,single layer (upper),,,,,,False
+PIK3C2G,1,upper,down,0.0640967711559183,upper:4.06,upper:-0.25,single layer (upper),,,,,,False
+DNAH3,1,upper,down,0.0645893664823115,upper:3.26,upper:-0.25,single layer (upper),,,,,,False
+GNA14,1,upper,down,0.0648524842824379,upper:2.14,upper:-0.12,single layer (upper),,,,,,False
+IL17RC,1,upper,up,0.0672717005068596,upper:2.99,upper:0.15,single layer (upper),,,,,,False
+CLGN,1,upper,up,0.0696762757500263,upper:4.39,upper:0.12,single layer (upper),,,,,,False
+CEBPB-AS1,1,upper,down,0.069749965796148,upper:3.92,upper:-0.18,single layer (upper),,,,,,False
+COL4A3,1,upper,down,0.069749965796148,upper:4.02,upper:-0.16,single layer (upper),,,,,,False
+SPACA9,1,upper,down,0.069749965796148,upper:3.11,upper:-0.13,single layer (upper),,,,,,False
+NPM3,1,upper,down,0.0722406499375551,upper:4.29,upper:-0.13,single layer (upper),,,,,,False
+LAMA1,1,upper,down,0.0733630857029393,upper:4.28,upper:-0.24,single layer (upper),,,,,,False
+CLDN16,1,upper,down,0.0736091599196444,upper:4.33,upper:-0.10,single layer (upper),,,,,,False
+PHLDA2,1,upper,down,0.0737921071457562,upper:3.45,upper:-0.22,single layer (upper),,,,,,False
+RPL39L,1,upper,down,0.0737921071457562,upper:3.91,upper:-0.13,single layer (upper),,,,,,False
+SEMA6A-AS1,1,upper,down,0.0737921071457562,upper:3.66,upper:-0.16,single layer (upper),,,,,,False
+DPYD-AS1,1,upper,down,0.0738917056463612,upper:4.44,upper:-0.17,single layer (upper),,,,,,False
+C1orf112,1,upper,down,0.0741024722850236,upper:4.26,upper:-0.14,single layer (upper),,,,,,False
+ALK,1,upper,down,0.0746706761145584,upper:3.64,upper:-0.10,single layer (upper),,,,,,False
+CDRT4,1,upper,down,0.0767381335514655,upper:2.97,upper:-0.15,single layer (upper),,,,,,False
+SCHLAP1,1,upper,down,0.0773532077060814,upper:4.21,upper:-0.19,single layer (upper),,,,,,False
+Z99774.1,1,upper,down,0.0773532077060814,upper:3.52,upper:-0.40,single layer (upper),,,,,,False
+MERTK,1,upper,down,0.0776240815352242,upper:2.67,upper:-0.18,single layer (upper),,,,,,False
+NALCN-AS1,1,upper,down,0.0776240815352242,upper:3.75,upper:-0.27,single layer (upper),,,,,,False
+DEUP1,1,upper,down,0.080120281096156,upper:4.23,upper:-0.25,single layer (upper),,,,,,False
+PIK3AP1,1,upper,down,0.0802023390032675,upper:4.10,upper:-0.19,single layer (upper),,,,,,False
+CEMIP2,1,upper,up,0.0827096463817884,upper:3.98,upper:0.13,single layer (upper),,,,,,False
+ATP13A5,1,upper,down,0.0830987319290936,upper:3.84,upper:-0.18,single layer (upper),,,,,,False
+CCDC192,1,upper,down,0.0830987319290936,upper:3.64,upper:-0.18,single layer (upper),,,,,,False
+ISLR,1,upper,up,0.0830987319290936,upper:4.22,upper:0.19,single layer (upper),,,,,,False
+OVOL2,1,upper,down,0.0830987319290936,upper:4.46,upper:-0.13,single layer (upper),,,,,,False
+PTPRQ,1,upper,down,0.0836554257425062,upper:3.06,upper:-0.15,single layer (upper),,,,,,False
+CR1L,1,upper,down,0.0838535991562283,upper:3.53,upper:-0.26,single layer (upper),,,,,,False
+NTN5,1,upper,down,0.0842292642507407,upper:4.45,upper:-0.17,single layer (upper),,,,,,False
+IFIT1,1,upper,up,0.084757738727227,upper:3.29,upper:0.13,single layer (upper),,,,,,False
+ITGAL,1,upper,down,0.0848593043406867,upper:3.73,upper:-0.23,single layer (upper),,,,,,False
+RIN3,1,upper,down,0.0848949523977977,upper:4.42,upper:-0.18,single layer (upper),,,,,,False
+LY86,1,upper,down,0.0851259676748082,upper:3.51,upper:-0.29,single layer (upper),,,,,,False
+PLD1,1,upper,down,0.0858185692797524,upper:2.84,upper:-0.15,single layer (upper),,,,,,False
+TFEB,1,upper,up,0.0869595268829692,upper:3.62,upper:0.15,single layer (upper),,,,,,False
+ZNF451-AS1,1,upper,down,0.0874334002652068,upper:3.74,upper:-0.23,single layer (upper),,,,,,False
+SCNM1,1,upper,down,0.087698909458528,upper:3.75,upper:-0.14,single layer (upper),,,,,,False
+C12orf40,1,upper,down,0.08797925702406,upper:3.68,upper:-0.22,single layer (upper),,,,,,False
+CLU,1,upper,up,0.0879966327486009,upper:2.43,upper:0.22,single layer (upper),,,,,,False
+SYNPR-AS1,1,upper,down,0.0879966327486009,upper:3.68,upper:-0.20,single layer (upper),,,,,,False
+FAM43A,1,upper,up,0.0885487662638031,upper:2.63,upper:0.26,single layer (upper),,,,,,False
+SMCR5,1,upper,down,0.0885487662638031,upper:3.22,upper:-0.25,single layer (upper),,,,,,False
+SPATA24,1,upper,down,0.0885487662638031,upper:3.64,upper:-0.21,single layer (upper),,,,,,False
+TMEM200A,1,upper,down,0.0885487662638031,upper:4.23,upper:-0.19,single layer (upper),,,,,,False
+RAI14,1,upper,down,0.0899210899809166,upper:3.92,upper:-0.27,single layer (upper),,,,,,False
+MEF2C-AS2,1,upper,down,0.0902167491115709,upper:3.74,upper:-0.20,single layer (upper),,,,,,False
+RSPH9,1,upper,down,0.0904517964853827,upper:3.79,upper:-0.18,single layer (upper),,,,,,False
+DMC1,1,upper,down,0.0907220429380351,upper:4.20,upper:-0.33,single layer (upper),,,,,,False
+C2orf50,1,upper,down,0.0914151300091842,upper:1.77,upper:-0.22,single layer (upper),,,,,,False
+FILIP1,1,upper,down,0.093075561090296,upper:4.28,upper:-0.14,single layer (upper),,,,,,False
+LEPR,1,upper,down,0.0932563207665846,upper:4.55,upper:-0.15,single layer (upper),,,,,,False
+NEUROD1,1,upper,up,0.0932563207665846,upper:1.55,upper:0.23,single layer (upper),,,,,,False
+OOEP,1,upper,up,0.0932563207665846,upper:2.62,upper:0.27,single layer (upper),,,,,,False
+HLA-DPB1,1,upper,up,0.0933300176033336,upper:2.68,upper:0.18,single layer (upper),,,,,,False
+SHROOM3,1,upper,down,0.09343773483474,upper:2.62,upper:-0.13,single layer (upper),,,,,,False
+SLC26A4,1,upper,down,0.0938050980858293,upper:3.32,upper:-0.15,single layer (upper),,,,,,False
+MYO1F,1,upper,down,0.0944377624913396,upper:3.27,upper:-0.23,single layer (upper),,,,,,False
+FLRT1,1,upper,down,0.0946664771666161,upper:4.31,upper:-0.17,single layer (upper),,,,,,False
+TRPC4,1,upper,up,0.0946664771666161,upper:3.29,upper:0.21,single layer (upper),,,,,,False
+IGFBP4,1,upper,up,0.094834033914636,upper:2.93,upper:0.18,single layer (upper),,,,,,False
+SLC14A2,1,upper,down,0.0960398656444128,upper:4.23,upper:-0.15,single layer (upper),,,,,,False
+STUM,1,upper,down,0.0963114651540878,upper:4.49,upper:-0.16,single layer (upper),,,,,,False
+FKBP5,1,upper,up,0.0972629976183793,upper:3.43,upper:0.18,single layer (upper),,,,,,False
+GALR1,1,upper,down,0.0972914040062911,upper:3.70,upper:-0.17,single layer (upper),,,,,,False
+GOLIM4,1,upper,down,0.0972914040062911,upper:3.52,upper:-0.15,single layer (upper),,,,,,False
+HPN,1,upper,down,0.0972914040062911,upper:3.15,upper:-0.25,single layer (upper),,,,,,False
+RASSF3,1,upper,down,0.0972914040062911,upper:2.31,upper:-0.19,single layer (upper),,,,,,False
+TMEM51-AS1,1,upper,down,0.0972914040062911,upper:3.45,upper:-0.21,single layer (upper),,,,,,False
+TXK,1,upper,down,0.0984680362789555,upper:2.79,upper:-0.15,single layer (upper),,,,,,False
+CCER2,1,upper,down,0.0987616610743377,upper:2.31,upper:-0.18,single layer (upper),,,,,,False
+CAPS,1,upper,down,0.0999910832141196,upper:4.35,upper:-0.17,single layer (upper),,,,,,False
+TMTC1,1,upper,up,0.0999910832141196,upper:1.87,upper:0.14,single layer (upper),,,,,,False
+BDNF-AS,2,"upper,deep",down,9.85662967527058e-06,upper:3.73;deep:3.68,upper:-0.26;deep:-0.36,synchronous,-0.0498241774994204,-1.330906098961578,1.4914137112361705,0.0949766989041768,,False
+SPRY4-AS1,2,"upper,deep",down,5.204757343204956e-05,upper:3.72;deep:3.77,upper:-0.77;deep:-0.77,synchronous,0.0473412603494747,-1.3501098022672442,1.338108634936021,-0.0033000623750442,down,False
+PDE10A,2,"upper,deep",down,9.091080088592752e-05,upper:3.94;deep:3.79,upper:-0.34;deep:-0.40,synchronous,-0.1483136380063013,-1.4632968823878754,1.280115218494785,0.0561410711822157,down,False
+ADAMTS2,2,"upper,deep",up,9.476254945564769e-05,upper:4.36;deep:3.87,upper:0.32;deep:0.45,synchronous,-0.4931061050689302,-1.5289058142912186,1.234846586714027,0.1364050717234499,,False
+MAGT1,2,"upper,deep",down,9.476254945564769e-05,upper:2.43;deep:3.19,upper:-0.19;deep:-0.27,synchronous,0.7601753895129898,-1.5999781532425423,2.100944556643333,0.0798625246986335,,False
+HES4,2,"upper,deep",down,0.0001599752468791,upper:4.09;deep:4.01,upper:-0.45;deep:-0.37,synchronous,-0.0782842429501949,-1.8200772655301525,1.4305314006890208,-0.0749349555631917,,False
+UST,2,"upper,deep",down,0.0001599752468791,upper:3.94;deep:3.59,upper:-0.36;deep:-0.33,synchronous,-0.342783506656944,-1.7960406066135894,1.641330969371781,-0.0362977315351926,down,False
+DCDC2,2,"upper,deep",down,0.0002410263486558,upper:4.25;deep:4.34,upper:-0.23;deep:-0.33,synchronous,0.0876175821274376,-0.9058994397870276,1.3279392879194745,0.0920260272906655,,False
+C2orf73,2,"upper,deep",down,0.0003504583725127,upper:1.99;deep:3.65,upper:-0.38;deep:-0.34,synchronous,1.6613409813650368,-2.2397304932366366,2.330688658097332,-0.0339923175633451,,False
+RPH3A,2,"upper,deep",down,0.0003504583725127,upper:3.57;deep:3.84,upper:-0.11;deep:-0.17,synchronous,0.2729233396840892,-1.7024854539206782,1.7545522650628032,0.0531542725009061,down,False
+ADCY8,2,"upper,deep",down,0.0003721789425973,upper:2.77;deep:2.95,upper:-0.25;deep:-0.16,synchronous,0.1865892512503701,-1.1226844258712876,1.8749899517147683,-0.0881583051060532,,False
+ADTRP,2,"upper,deep",down,0.0004881232998413,upper:3.46;deep:2.87,upper:-0.45;deep:-0.33,synchronous,-0.5835974919677142,-2.081330869004669,1.0723406572094174,-0.1252129237531554,,False
+FRMD6-AS2,2,"upper,deep",down,0.0005011263249025,upper:4.28;deep:4.40,upper:-0.49;deep:-0.58,synchronous,0.1206630006430574,-0.7108050733153947,0.842379063892916,0.084002316464813,,False
+TRIM54,2,"upper,deep",down,0.0005011263249025,upper:4.17;deep:3.71,upper:-0.26;deep:-0.38,synchronous,-0.4605012983413847,-2.3245053516029914,2.3801391302414734,0.1185743423182897,,False
+NFKBIA,2,"upper,deep",up,0.0005992002781235,upper:3.73;deep:3.36,upper:0.24;deep:0.28,synchronous,-0.3736721657895094,-2.496366364072713,1.1515343815224204,0.0368089957213513,,False
+PCED1B,2,"upper,deep",down,0.0006351805541926,upper:4.37;deep:3.72,upper:-0.30;deep:-0.36,synchronous,-0.6450972575852443,-1.4216710652729854,0.4884267668944458,0.0621364075089483,,False
+Z93930.2,2,"upper,deep",down,0.0006351805541926,upper:4.24;deep:4.25,upper:-0.22;deep:-0.33,synchronous,0.0076176547575739,-2.1128483299470497,2.6935951212777725,0.1182070136568824,,False
+APLF,2,"upper,deep",down,0.0007253015700147,upper:4.15;deep:4.07,upper:-0.20;deep:-0.21,synchronous,-0.0772129514725269,-1.1047929230757352,2.844439397206289,0.0040775567072932,,False
+WDR64,2,"upper,deep",up,0.0007706434598079,upper:4.56;deep:4.59,upper:0.67;deep:0.40,synchronous,0.0324287502358952,-2.7918700704642108,0.8435501231565026,-0.2685653242899669,,False
+SLC5A3,2,"upper,deep",up,0.0008073855009486,upper:3.82;deep:3.91,upper:0.33;deep:0.29,synchronous,0.0923260669368022,-1.8159552605227216,2.072005795392307,-0.0416240364563538,,False
+AGBL1,2,"upper,deep",down,0.0009951399944947,upper:4.03;deep:4.45,upper:-0.56;deep:-0.55,synchronous,0.4234828984126109,-0.4948256341241939,1.7187056699659444,-0.0127729814348798,,False
+CCDC178,2,"upper,deep",up,0.0010323099604578,upper:4.19;deep:4.53,upper:0.24;deep:0.35,synchronous,0.3393225397172417,-0.6920258522800499,2.628657354455109,0.1117717796749323,,False
+DRD1,2,"upper,deep",up,0.0010323099604578,upper:3.82;deep:3.32,upper:0.25;deep:0.28,synchronous,-0.4967502914875863,-2.458381963195784,1.5831902430135163,0.0363050912378242,,False
+STARD4-AS1,2,"upper,deep",down,0.0010323099604578,upper:3.65;deep:3.73,upper:-0.31;deep:-0.21,synchronous,0.0796029664046558,-2.400660216928435,1.617346516618445,-0.0929125517529384,,False
+C8orf37-AS1,2,"upper,deep",down,0.0011916808158222,upper:4.09;deep:3.74,upper:-0.34;deep:-0.31,synchronous,-0.353507023446612,-2.1411395882318454,1.2988891314350026,-0.0325020146916634,,False
+LIX1-AS1,2,"upper,deep",down,0.0014404234789992,upper:3.31;deep:3.95,upper:-0.16;deep:-0.19,synchronous,0.6403006854018012,-1.6239192854763056,2.4721950946179425,0.0316029661552647,,False
+PRELP,2,"upper,deep",up,0.0014504328504845,upper:4.12;deep:3.97,upper:0.51;deep:0.41,synchronous,-0.146161392972592,-1.9853864685490648,1.6880858654341082,-0.0971828269941082,,False
+C12orf42,2,"upper,deep",down,0.0015603639544906,upper:4.60;deep:4.14,upper:-0.30;deep:-0.29,synchronous,-0.463517298387567,-1.747675698558793,0.8640906332131546,-0.0099355100622296,,False
+ATP8B1,2,"upper,deep",down,0.0018809523341228,upper:2.60;deep:2.34,upper:-0.28;deep:-0.17,synchronous,-0.2615299901941331,-2.4301931992220998,1.7937892784433358,-0.1070763749151039,,False
+CASC2,2,"upper,deep",down,0.0018809523341228,upper:4.15;deep:3.09,upper:-0.13;deep:-0.17,synchronous,-1.0688440282546092,-1.9251785498530616,1.390413745916936,0.0466408761174733,,False
+FREM3,2,"upper,deep",down,0.0018809523341228,upper:3.75;deep:3.76,upper:-0.30;deep:-0.35,synchronous,0.0155916503311561,-1.792086237274347,1.7561869262021736,0.0507071638594325,,False
+CEBPD,2,"upper,deep",up,0.0020701001840086,upper:4.08;deep:3.24,upper:0.20;deep:0.25,synchronous,-0.840804099140145,-1.754805108553383,1.476474018381398,0.0542120633034785,,False
+FGF1,2,"upper,deep",down,0.0021739186602438,upper:3.53;deep:3.66,upper:-0.30;deep:-0.36,synchronous,0.1240513537435855,-1.9983979263941765,1.8130253955515807,0.0568929240953039,,False
+STS,2,"upper,deep",down,0.0021890905552902,upper:3.93;deep:4.27,upper:-0.13;deep:-0.10,synchronous,0.3454250899349754,-1.904892892174916,1.587963087585056,-0.0274193317644565,,False
+DNAJC5G,2,"upper,deep",down,0.0022067854017116,upper:4.08;deep:3.52,upper:-0.23;deep:-0.38,synchronous,-0.5597205414832842,-2.6777167925384067,2.536801189018673,0.146821591080191,,False
+DCDC1,2,"upper,deep",down,0.0025609659063716,upper:4.16;deep:4.07,upper:-0.18;deep:-0.21,synchronous,-0.0936635947018057,-2.4721765429142524,1.340668967212867,0.0379767349537262,,False
+NR4A1,2,"upper,deep",down,0.0031689315830903,upper:3.55;deep:3.71,upper:-0.32;deep:-0.33,synchronous,0.1549756705539366,-2.0335341962732167,2.2569796256686336,0.0157818346014218,,False
+IGFBP5,2,"upper,deep",up,0.0032301505522652,upper:2.73;deep:2.67,upper:0.32;deep:0.23,synchronous,-0.0546392826636939,-2.6274431214530574,2.458232227055859,-0.0885454616793485,,False
+SCGN,2,"upper,deep",up,0.0037985683541625,upper:3.34;deep:4.09,upper:0.67;deep:0.41,synchronous,0.7520752154833832,-1.8914449469104448,2.828569095314774,-0.2568049169656555,,False
+SCOC-AS1,2,"upper,deep",down,0.003953649365514,upper:4.26;deep:3.70,upper:-0.14;deep:-0.25,synchronous,-0.5697245313487261,-2.8249203620216754,1.948931697382536,0.1077200649822314,,False
+SLC44A5,2,"upper,deep",down,0.0042500740679875,upper:2.95;deep:3.96,upper:-0.16;deep:-0.17,synchronous,1.0079148047556392,-1.5662767393162558,1.9323379314139968,0.0136201034696798,,False
+CAT,2,"upper,deep",down,0.0042659924367197,upper:4.21;deep:1.77,upper:-0.21;deep:-0.22,synchronous,-2.437697882903969,-3.3056927400979776,0.1465723930329266,0.011731005593518,,False
+FAM169B,2,"upper,deep",up,0.0043787672808464,upper:4.02;deep:3.20,upper:0.31;deep:0.31,synchronous,-0.8237167482617456,-1.960059306967256,2.680241470083033,0.0026268979510393,,False
+NRIP2,2,"upper,deep",up,0.0050168087324898,upper:4.02;deep:2.79,upper:0.38;deep:0.34,synchronous,-1.2330559021295926,-2.562207932782534,2.1508891227119404,-0.037253533788015,,False
+GABRA6,2,"upper,deep",down,0.0056083093294734,upper:4.30;deep:4.27,upper:-0.19;deep:-0.15,synchronous,-0.0236648640529613,-1.0484939702031002,1.396844813022961,-0.0341941240710809,,False
+SHC4,2,"upper,deep",down,0.005634137061706,upper:3.19;deep:3.52,upper:-0.35;deep:-0.38,synchronous,0.3287613754302881,-1.9171976994372515,2.397421253602429,0.032423617939286,,False
+CLYBL,2,"upper,deep",down,0.0059863354277347,upper:1.83;deep:1.85,upper:-0.16;deep:-0.20,synchronous,0.0244741537143695,-1.651693709055506,1.7810652826771012,0.0438294967970499,,False
+KLHL13,2,"upper,deep",up,0.0060915615693366,upper:4.05;deep:1.87,upper:0.20;deep:0.22,synchronous,-2.1836182097792194,-2.9616347573562467,1.4662208481633012,0.0223805525421523,,False
+C1QTNF7,2,"upper,deep",down,0.0061633302998695,upper:3.69;deep:3.79,upper:-0.50;deep:-0.42,synchronous,0.0928514780258294,-0.8050598764009529,0.9680031926984632,-0.0786203973516691,,False
+NEDD9,2,"upper,deep",down,0.0063762166302572,upper:3.24;deep:3.10,upper:-0.34;deep:-0.28,synchronous,-0.1378648620110674,-2.4386946413252275,2.0477862452250277,-0.0653199982037368,,False
+TMEM47,2,"upper,deep",up,0.0069552970013371,upper:2.88;deep:3.55,upper:0.25;deep:0.22,synchronous,0.6684108701155896,-1.8553385603928916,2.1433571973484207,-0.0246701046437849,,False
+CREB5,2,"upper,deep",down,0.007086734055105,upper:1.80;deep:1.57,upper:-0.28;deep:-0.32,synchronous,-0.2294895219528822,-2.918685612109124,1.851851625424017,0.039285900808218,up,False
+CSNKA2IP,2,"upper,deep",down,0.0074859628155551,upper:4.44;deep:4.59,upper:-0.19;deep:-0.32,synchronous,0.1427389897135337,-0.5922578595761223,3.30404007626918,0.1267821316069503,,False
+USP2-AS1,2,"upper,deep",down,0.0078910746384426,upper:4.30;deep:3.94,upper:-0.22;deep:-0.23,synchronous,-0.3631834517904379,-1.8130427605820305,1.7757611520177763,0.0112536539251205,,False
+IL12RB2,2,"upper,deep",down,0.0085425213521062,upper:4.14;deep:2.79,upper:-0.19;deep:-0.19,synchronous,-1.346180419880424,-2.400364519643102,1.316436472044165,0.0046228313909322,,False
+CD81-AS1,2,"upper,deep",down,0.0087884850629066,upper:3.57;deep:4.20,upper:-0.27;deep:-0.29,synchronous,0.6344791349086021,-1.3049641328021384,2.008534876229546,0.0220343949157517,,False
+FRMD6,2,"upper,deep",down,0.00879909251261,upper:3.98;deep:4.07,upper:-0.19;deep:-0.15,synchronous,0.0863653871002063,-2.19710615694147,1.2377521803999874,-0.0402145805594085,,False
+IQCH,2,"upper,deep",down,0.0089947380237476,upper:3.97;deep:3.83,upper:-0.16;deep:-0.16,synchronous,-0.1343427165572165,-1.8101610541641704,1.8640084189166903,-0.0005813521026707,,False
+CA8,2,"upper,deep",up,0.0090350240922794,upper:4.26;deep:4.34,upper:0.17;deep:0.28,synchronous,0.0741561374911571,-2.688466866026798,1.8636677334360017,0.1020281251167333,,False
+TRMT9B,2,"upper,deep",down,0.0096538286550611,upper:2.28;deep:2.98,upper:-0.17;deep:-0.14,synchronous,0.6945505343936169,-1.7951097607720452,2.602253970382916,-0.0371366066601775,,False
+PLCXD2,2,"upper,deep",up,0.0098505173906476,upper:3.13;deep:2.77,upper:0.25;deep:0.25,synchronous,-0.3517544109423138,-2.589561478736694,2.20823564697712,0.0028108651168521,,False
+CXXC4,2,"upper,deep",up,0.0111901764099272,upper:3.53;deep:3.51,upper:0.15;deep:0.19,synchronous,-0.0203554171295014,-1.8252391770973904,1.3813634470369407,0.036571141516974,,False
+UFL1-AS1,2,"upper,deep",down,0.0112730996981126,upper:3.62;deep:4.10,upper:-0.15;deep:-0.20,synchronous,0.4722605386069171,-1.0540744137926985,2.4870328258192385,0.0545802267005938,,False
+FGGY,2,"upper,deep",down,0.0114716781531014,upper:4.08;deep:3.95,upper:-0.19;deep:-0.20,synchronous,-0.1273629517604751,-2.793327058450548,2.4613750327031227,0.0116926253530398,,False
+KIAA0408,2,"upper,deep",up,0.0117476073567413,upper:1.80;deep:3.14,upper:0.14;deep:0.15,synchronous,1.341989723478349,-2.421547328168129,2.4417427815226733,0.0103674673209105,,False
+FGF10,2,"upper,deep",up,0.0118141736173967,upper:3.81;deep:3.49,upper:0.44;deep:0.21,synchronous,-0.3134232389616286,-2.86746661112036,2.094202165052366,-0.2308593963617763,,False
+EDEM2,2,"upper,deep",down,0.0118155425916642,upper:4.38;deep:4.41,upper:-0.12;deep:-0.20,synchronous,0.0269791012023045,-2.127367427542448,2.8906246723385123,0.0871981064761116,,False
+NOX4,2,"upper,deep",down,0.0124497965495892,upper:2.98;deep:4.54,upper:-0.37;deep:-0.23,synchronous,1.5646512240867303,-0.519082791043002,3.059951064197931,-0.1365556624786468,,False
+PDYN,2,"upper,deep",up,0.0139986090947521,upper:3.72;deep:4.28,upper:0.39;deep:0.37,synchronous,0.5670319873753479,-1.5014718788417325,1.908746141182841,-0.0207784734461466,,False
+MEG3,2,"upper,deep",down,0.0144045726409815,upper:2.82;deep:3.04,upper:-0.13;deep:-0.13,synchronous,0.2240277784800468,-1.7730885839622783,1.7966316817626031,-0.0051859883405265,,False
+ITGB8,2,"upper,deep",up,0.0150485122550994,upper:3.44;deep:3.32,upper:0.18;deep:0.19,synchronous,-0.1202197447625092,-2.366857169739275,1.985109994114215,0.0111887780182733,,True
+TXLNB,2,"upper,deep",down,0.0154805796285701,upper:3.13;deep:2.41,upper:-0.24;deep:-0.27,synchronous,-0.7136427960288447,-2.380569260103885,1.5393747641210362,0.0291963313440719,,False
+PCSK1,2,"upper,deep",down,0.0155875151307223,upper:3.53;deep:4.10,upper:-0.13;deep:-0.18,synchronous,0.5638249569951093,-1.2265763913985592,2.8602008673268,0.0482439970805345,,False
+TMC7,2,"upper,deep",down,0.0155875151307223,upper:4.03;deep:3.03,upper:-0.26;deep:-0.25,synchronous,-0.9971736333836956,-2.8572037764023857,1.964703974940954,-0.0162908917780754,,False
+EPN3,2,"upper,deep",up,0.0159650226013832,upper:2.52;deep:1.89,upper:0.33;deep:0.47,synchronous,-0.6360827288395611,-1.4446567881697971,2.3744716801976016,0.1488356529925225,,False
+ST3GAL3,2,"upper,deep",down,0.0178624835206143,upper:2.90;deep:4.01,upper:-0.10;deep:-0.10,synchronous,1.108043282715999,-2.157851094757366,1.9239775283444904,-0.0023250352396339,,False
+TIMM23B,2,"upper,deep",down,0.0178788385145826,upper:3.94;deep:3.84,upper:-0.14;deep:-0.16,synchronous,-0.1035393796539824,-1.7665102919869675,2.029298462142245,0.0287047783511453,,False
+CUBN,2,"upper,deep",up,0.0179561725897349,upper:4.21;deep:4.28,upper:0.27;deep:0.17,synchronous,0.0734767864789796,-2.7003580115422734,2.6309756530525115,-0.1023382985428067,,False
+EDA,2,"upper,deep",up,0.0179561725897349,upper:4.35;deep:3.11,upper:0.11;deep:0.19,synchronous,-1.2431057774298042,-2.9273515061272324,1.831236946412316,0.0841731199197475,,False
+C12orf56,2,"upper,deep",down,0.018369958807301,upper:3.15;deep:3.79,upper:-0.41;deep:-0.18,synchronous,0.6390135367263069,-2.152171322466323,2.9476995896510845,-0.2280835000380388,,False
+Z97989.1,2,"upper,deep",up,0.018369958807301,upper:2.07;deep:3.67,upper:0.29;deep:0.18,synchronous,1.6001131831552702,-1.1537340923709911,2.8766359380542634,-0.1064855424320556,,False
+NECTIN3-AS1,2,"upper,deep",down,0.0185059530283165,upper:4.15;deep:3.77,upper:-0.20;deep:-0.26,synchronous,-0.3797521422987565,-1.8979309551159456,1.7139336765388788,0.0544937361573691,,False
+NEFH,2,"upper,deep",up,0.0190239471110394,upper:4.12;deep:2.88,upper:0.38;deep:0.26,synchronous,-1.241496104631451,-2.600263705044139,2.264050318231719,-0.1212017281685723,,False
+SVIL,2,"upper,deep",down,0.0190239471110394,upper:3.65;deep:3.60,upper:-0.28;deep:-0.23,synchronous,-0.0478232974774967,-2.640684706716551,1.9465853112404323,-0.0498811547994631,,False
+HDAC2-AS2,2,"upper,deep",down,0.0193083315009226,upper:4.05;deep:3.69,upper:-0.14;deep:-0.11,synchronous,-0.365340410246027,-2.9149263036558857,2.007195719423904,-0.0275109570066974,,False
+RASGRP3,2,"upper,deep",down,0.0193083315009226,upper:3.98;deep:4.23,upper:-0.29;deep:-0.26,synchronous,0.244988445920838,-2.4117905746185944,1.8499274852878336,-0.0297414412649573,,False
+ETV5,2,"upper,deep",down,0.0195739486575287,upper:3.57;deep:3.48,upper:-0.21;deep:-0.26,synchronous,-0.0948844570104871,-2.096299446198092,2.3135377880929684,0.0466496215027311,,False
+ZBBX,2,"upper,deep",down,0.0205330669526724,upper:2.83;deep:2.94,upper:-0.14;deep:-0.22,synchronous,0.1134531737941501,-2.4598776545859447,1.8649189216327315,0.0830013795767422,,False
+DOCK8,2,"upper,deep",down,0.0211821144171781,upper:1.56;deep:1.83,upper:-0.39;deep:-0.50,synchronous,0.267789659086232,-2.0426035001274045,2.915357789064108,0.1088674998725819,,False
+OTOGL,2,"upper,deep",down,0.0211821144171781,upper:3.44;deep:3.45,upper:-0.24;deep:-0.22,synchronous,0.0047451947056789,-2.6895207133413885,2.550619860328086,-0.0212308977545896,,False
+SORCS2,2,"upper,deep",down,0.0216062627610323,upper:2.86;deep:2.87,upper:-0.23;deep:-0.21,synchronous,0.0006693585930208,-1.9592357444777584,1.8524950312241983,-0.0123333556262038,,False
+PRELID3B,2,"upper,deep",up,0.0218838916887323,upper:2.58;deep:2.61,upper:0.23;deep:0.20,synchronous,0.0297879055482353,-2.5184730424356454,2.138593857860296,-0.0283374838564083,,False
+NPIPB6,2,"upper,deep",up,0.022067999079232,upper:3.31;deep:4.15,upper:0.35;deep:0.24,synchronous,0.8415422110903855,-0.5248256951237816,3.005470620496702,-0.1071008828507607,,False
+TOB1,2,"upper,deep",up,0.022181943451292,upper:3.42;deep:3.53,upper:0.13;deep:0.12,synchronous,0.1059109770080077,-2.042235639251936,1.720756387429181,-0.0033865573890865,,False
+PLS3,2,"upper,deep",down,0.0223269548362257,upper:3.42;deep:3.75,upper:-0.14;deep:-0.11,synchronous,0.3264974063891495,-2.1472558708975065,2.5485620043481574,-0.0335743839822366,,False
+SLC22A6,2,"upper,deep",down,0.0228547468012471,upper:3.58;deep:3.69,upper:-0.40;deep:-0.40,synchronous,0.1047842346299192,-2.371900683100866,2.275652782834068,0.0082024573432919,,False
+NTN1,2,"upper,deep",down,0.0231991630760461,upper:4.22;deep:3.96,upper:-0.33;deep:-0.26,synchronous,-0.2598019113248964,-2.6080299128668325,2.399547207743243,-0.0693106352701667,,False
+HCG11,2,"upper,deep",up,0.0264889537028439,upper:2.01;deep:2.92,upper:0.20;deep:0.21,synchronous,0.9111132402737724,-1.7293628692537042,2.816941452421315,0.0057670483787015,,False
+PELI2,2,"upper,deep",up,0.0265277018061453,upper:4.01;deep:3.57,upper:0.23;deep:0.15,synchronous,-0.4435047490608295,-2.132474438231992,1.8668748097166012,-0.0762946709982044,,False
+HEXIM1,2,"upper,deep",up,0.027891132178367,upper:4.09;deep:2.93,upper:0.21;deep:0.22,synchronous,-1.1533077135368122,-2.7221857956842346,2.207663080624773,0.0141154870920503,,False
+MT-ND3,2,"upper,deep",up,0.027891132178367,upper:2.81;deep:2.95,upper:0.54;deep:0.49,synchronous,0.1437378968826773,-1.877795473950891,1.875451616318145,-0.0528733685975207,,False
+HSD11B2,2,"upper,deep",up,0.0282386913095574,upper:3.94;deep:3.94,upper:0.30;deep:0.30,synchronous,0.0050304331868677,-1.808561885027014,2.461716830414357,-0.0023723258963718,,False
+C19orf44,2,"upper,deep",down,0.0284023631811708,upper:1.75;deep:1.96,upper:-0.20;deep:-0.23,synchronous,0.2078094400664346,-1.8146946751809807,2.642017503317753,0.0243956094301313,,False
+GLYATL2,2,"upper,deep",down,0.0284023631811708,upper:3.68;deep:4.18,upper:-0.10;deep:-0.14,synchronous,0.5006159309353315,-2.303799669410646,2.067234435949333,0.0399975425148407,,False
+MEIS3,2,"upper,deep",down,0.0284023631811708,upper:4.47;deep:3.72,upper:-0.20;deep:-0.12,synchronous,-0.7519907817686231,-2.6448681831093035,1.628898753995033,-0.0781738607149513,,False
+PRKD2,2,"upper,deep",down,0.0309964928779808,upper:2.09;deep:2.91,upper:-0.30;deep:-0.25,synchronous,0.8214067369772418,-1.49701954085088,2.467471508459412,-0.057061034111748,,False
+OCA2,2,"upper,deep",down,0.0313570847923234,upper:2.98;deep:2.81,upper:-0.14;deep:-0.13,synchronous,-0.1619066061024275,-1.848083741493346,1.7224909592161708,-0.009134090010848,,False
+DLEU7,2,"upper,deep",down,0.0316256705226887,upper:4.00;deep:2.99,upper:-0.11;deep:-0.12,synchronous,-1.0079704286242137,-1.9823346130550592,1.7823238926793863,0.0158510280431134,,False
+GRID2IP,2,"upper,deep",down,0.0317706129780894,upper:3.00;deep:2.59,upper:-0.37;deep:-0.39,synchronous,-0.4066729152188607,-2.6951620204736058,1.9499701044333693,0.0168193619178018,,False
+FAT2,2,"upper,deep",down,0.0321366685134868,upper:3.96;deep:4.13,upper:-0.25;deep:-0.29,synchronous,0.172467672815548,-1.1275639782090088,2.840575078837564,0.0349090889208616,,False
+BTG1,2,"upper,deep",up,0.0326446189910123,upper:3.27;deep:3.33,upper:0.16;deep:0.15,synchronous,0.0634766917753201,-1.819734050517381,2.3793424013797515,-0.0068843394787052,,False
+PIM1,2,"upper,deep",up,0.0326446189910123,upper:1.85;deep:2.75,upper:0.23;deep:0.23,synchronous,0.8995614623164834,-2.404652001043108,2.77759320463642,-0.0091685992707587,,False
+ABCB1,2,"upper,deep",down,0.0331552579262156,upper:1.94;deep:3.29,upper:-0.33;deep:-0.34,synchronous,1.3454673057618238,-2.00667641277846,2.247014453073985,0.0148007013942225,,False
+AMOTL2,2,"upper,deep",up,0.0331552579262156,upper:1.98;deep:2.07,upper:0.17;deep:0.20,synchronous,0.0932185930669614,-2.728211428650292,1.4771814071140976,0.0289117626115423,,False
+PAQR7,2,"upper,deep",down,0.0331552579262156,upper:3.74;deep:3.60,upper:-0.15;deep:-0.16,synchronous,-0.1375624804440566,-2.5070875400293406,1.2594344934860615,0.0174182021819228,,False
+DDX56,2,"upper,deep",up,0.0335243959356674,upper:3.07;deep:1.85,upper:0.13;deep:0.12,synchronous,-1.2172804097148495,-2.769274294804457,2.3676393373856333,-0.0139020705450153,,False
+BRCA1,2,"upper,deep",down,0.0343736817951138,upper:4.37;deep:3.33,upper:-0.14;deep:-0.21,synchronous,-1.0379934376061637,-3.134232800673047,2.014857706078784,0.0683168853100303,,False
+ZPBP,2,"upper,deep",down,0.0349125776962791,upper:3.79;deep:3.69,upper:-0.21;deep:-0.25,synchronous,-0.0943748278788054,-2.208836396166413,2.068652032325556,0.0352824441027174,,False
+FOXO4,2,"upper,deep",up,0.0350725600994761,upper:2.74;deep:1.93,upper:0.26;deep:0.29,synchronous,-0.8088221725818616,-2.655982018031096,1.822359253911617,0.0262734489625864,,False
+LMCD1-AS1,2,"upper,deep",down,0.0350725600994761,upper:2.90;deep:3.48,upper:-0.23;deep:-0.17,synchronous,0.5784277298075491,-1.8350578706826737,2.016241978392905,-0.0544121443042243,,False
+PHKA1,2,"upper,deep",up,0.0350725600994761,upper:4.64;deep:3.75,upper:0.22;deep:0.19,synchronous,-0.8878332037902824,-2.978150470912875,0.4695398798937581,-0.0380988989609642,,False
+VSTM2A,2,"upper,deep",up,0.0350725600994761,upper:2.92;deep:2.79,upper:0.17;deep:0.14,synchronous,-0.1307994195994515,-1.7512416609657775,1.610993136519744,-0.0257442924730366,,False
+WBP2NL,2,"upper,deep",down,0.035232859138755,upper:4.31;deep:4.14,upper:-0.15;deep:-0.15,synchronous,-0.1732575906332296,-2.437626296743133,1.7877457627283249,-0.0014049607364378,,False
+DLEC1,2,"upper,deep",down,0.0365439930731858,upper:4.26;deep:3.55,upper:-0.26;deep:-0.21,synchronous,-0.7095593738185793,-3.0445452252624587,2.0378553234598,-0.0553494589071435,,False
+SPOCK3,2,"upper,deep",up,0.0366273290655888,upper:3.55;deep:3.47,upper:0.23;deep:0.19,synchronous,-0.0808428451339038,-2.150883690204283,2.2084529816029024,-0.0362978045814759,,False
+TBR1,2,"upper,deep",up,0.0371624196978735,upper:1.90;deep:1.83,upper:0.20;deep:0.19,synchronous,-0.0749538894952058,-2.8165864856125484,1.8089188036832733,-0.0138149078019471,,False
+CHST9,2,"upper,deep",down,0.0372793930246177,upper:3.90;deep:3.99,upper:-0.33;deep:-0.19,synchronous,0.0874526587723703,-2.683242014267228,2.104524740187913,-0.137378498048463,,False
+SLC22A25,2,"upper,deep",down,0.0378513994479101,upper:3.45;deep:3.54,upper:-0.29;deep:-0.27,synchronous,0.0919071412970073,-2.566133120843165,2.4576606000719194,-0.0235530861543418,,False
+TMEM115,2,"upper,deep",up,0.0380418148548361,upper:1.72;deep:1.80,upper:0.27;deep:0.23,synchronous,0.0808235690449013,-2.775842194147125,1.1633606125821288,-0.0398589929406886,,False
+MYOCD,2,"upper,deep",down,0.0381412131660261,upper:2.71;deep:1.86,upper:-0.42;deep:-0.44,synchronous,-0.8518470798284404,-2.884634158483984,1.0095600254327786,0.0200763279049797,,False
+IFIT5,2,"upper,deep",up,0.0389903045542502,upper:2.80;deep:1.71,upper:0.21;deep:0.20,synchronous,-1.0845288637008246,-2.653295584009771,1.4407130508672423,-0.009239946517643,,False
+Z94721.1,2,"upper,deep",down,0.0389903045542502,upper:4.38;deep:2.74,upper:-0.18;deep:-0.20,synchronous,-1.6364940019891363,-3.132946768189817,0.7402182138656005,0.0259436342328775,,False
+U91319.1,2,"upper,deep",down,0.0405300823515397,upper:2.86;deep:2.69,upper:-0.15;deep:-0.18,synchronous,-0.1672338185270127,-1.786619298349047,1.403648309893733,0.0280175630205601,,False
+MT-CYB,2,"upper,deep",up,0.0416538231171439,upper:2.74;deep:2.92,upper:0.47;deep:0.38,synchronous,0.171860772325429,-1.7461569543985285,1.9775878662588453,-0.0969496970894832,,False
+DNAH11,2,"upper,deep",up,0.0420688259863393,upper:4.28;deep:3.48,upper:0.28;deep:0.29,synchronous,-0.8031779223269796,-2.733625517209077,2.480485074607613,0.0141651984268589,,False
+ENTPD1,2,"upper,deep",down,0.0424371093992922,upper:3.45;deep:3.70,upper:-0.18;deep:-0.22,synchronous,0.2505482614454871,-1.7438069674053711,2.185180897910064,0.0481716312199706,,False
+WDR97,2,"upper,deep",down,0.0427802938870451,upper:2.27;deep:2.11,upper:-0.35;deep:-0.30,synchronous,-0.1580760261199749,-1.8466457070445583,1.7059699521488496,-0.0530076998412399,,False
+MT-ND4,2,"upper,deep",up,0.0472676107953205,upper:2.67;deep:2.80,upper:0.47;deep:0.37,synchronous,0.1355687413588802,-1.5400948468405946,1.882669210563772,-0.0980290072328339,,False
+FZD1,2,"upper,deep",up,0.0475832425978991,upper:2.92;deep:4.22,upper:0.23;deep:0.28,synchronous,1.3079716352527648,-2.793281352312425,2.5366458854005303,0.0502729946368612,,False
+POU3F2,2,"upper,deep",up,0.0492007158249117,upper:2.95;deep:2.93,upper:0.17;deep:0.18,synchronous,-0.0196411320493468,-2.260431317049993,2.6150998883064616,0.010058269458167,,False
+ETV1,2,"upper,deep",down,0.0525924578119865,upper:3.82;deep:3.67,upper:-0.20;deep:-0.14,synchronous,-0.1505180116929923,-3.0085955184137734,2.0967079219396467,-0.0518638780981264,,False
+HIPK4,2,"upper,deep",down,0.0525924578119865,upper:3.72;deep:3.95,upper:-0.25;deep:-0.28,synchronous,0.2271354720816542,-2.404823710654149,2.651665306958433,0.0230855924640463,,False
+PHEX-AS1,2,"upper,deep",down,0.0547398550046842,upper:3.82;deep:4.08,upper:-0.17;deep:-0.14,synchronous,0.2559205100143871,-2.717362982278003,2.8658852318620807,-0.0345470780313431,,False
+ANKFN1,2,"upper,deep",down,0.0561356015370389,upper:3.89;deep:4.01,upper:-0.20;deep:-0.14,synchronous,0.1186870820043106,-2.8187169745470526,1.5817513462190835,-0.0578408698259031,,False
+ADGRL3-AS1,2,"upper,deep",down,0.0573613630528066,upper:3.99;deep:4.29,upper:-0.29;deep:-0.37,synchronous,0.2959497676800768,-2.777686318991406,2.929904662075393,0.0818372629707543,,False
+RNF217-AS1,2,"upper,deep",down,0.060956635899134,upper:3.81;deep:4.18,upper:-0.15;deep:-0.16,synchronous,0.3709203441436265,-2.506333431501897,3.0760285469628013,0.0131534401210796,,False
+SERHL2,2,"upper,deep",down,0.0614986871937413,upper:3.67;deep:3.56,upper:-0.17;deep:-0.19,synchronous,-0.1115316321944224,-2.5008815287090456,2.462835165272811,0.0212674088620062,,False
+ITGA10,2,"upper,deep",up,0.0619375230368521,upper:4.31;deep:4.32,upper:0.18;deep:0.21,synchronous,0.0074167622188172,-3.0679343377733823,3.1871104571601667,0.0251153708039652,,False
+INPP5D,2,"upper,deep",down,0.0625531648598808,upper:2.04;deep:2.40,upper:-0.29;deep:-0.26,synchronous,0.3611579928110761,-1.681504305038992,2.735759557668044,-0.0334476346968867,,False
+CDH4,2,"upper,deep",down,0.0625943115483979,upper:2.86;deep:3.08,upper:-0.14;deep:-0.15,synchronous,0.2177970738079369,-1.873944582141284,2.4049979916532167,0.0124999232776861,,False
+HS3ST3A1,2,"upper,deep",down,0.0628274556684094,upper:2.79;deep:1.88,upper:-0.32;deep:-0.47,synchronous,-0.9112058349646148,-2.855757139139417,0.9251423702454408,0.1440567624800475,,False
+SPDYE3,2,"upper,deep",down,0.0628274556684094,upper:3.59;deep:3.74,upper:-0.25;deep:-0.22,synchronous,0.1489303352962852,-2.3305518032412573,2.319200179275343,-0.0309020655734129,,False
+SLC22A24,2,"upper,deep",down,0.0631098565635373,upper:3.81;deep:3.61,upper:-0.29;deep:-0.23,synchronous,-0.2056635129569711,-2.843853138801943,1.881138421501114,-0.0607913858776107,,False
+ISOC1,2,"upper,deep",up,0.0634743251979053,upper:2.98;deep:1.97,upper:0.17;deep:0.20,synchronous,-1.0077972482348383,-2.9858235194048475,2.0097563768154743,0.0277401098379998,,False
+PXN,2,"upper,deep",up,0.0634743251979053,upper:3.52;deep:4.33,upper:0.14;deep:0.16,synchronous,0.814253413519587,-2.605296957056391,2.757184053222993,0.0213693074037269,,False
+ZEB1-AS1,2,"upper,deep",up,0.0645410837864158,upper:4.40;deep:4.18,upper:0.14;deep:0.11,synchronous,-0.2192495754553072,-3.1488371148957586,1.3263069401648655,-0.0363517492657757,,False
+GATD3A,2,"upper,deep",down,0.0647805954418567,upper:3.34;deep:3.51,upper:-0.39;deep:-0.44,synchronous,0.1702013428459311,-2.101075636382236,2.7070292155900018,0.0424473341478382,,False
+ZNF157,2,"upper,deep",down,0.0653950841043424,upper:4.16;deep:4.03,upper:-0.21;deep:-0.26,synchronous,-0.1336567717071396,-2.652542716979199,2.380061208017481,0.053748928399489,,False
+ANLN,2,"upper,deep",up,0.0743356209668267,upper:2.87;deep:4.39,upper:0.27;deep:0.19,synchronous,1.518326132798951,-1.7698364105223412,2.6428371109885007,-0.0850115169281817,,False
+CCDC141,2,"upper,deep",down,0.0773532077060814,upper:4.36;deep:4.29,upper:-0.54;deep:-0.37,synchronous,-0.0678482560707214,-2.7331597788965385,2.6335816209295104,-0.1727482065564758,,False
+FAM86C1,2,"upper,deep",down,0.07738404178706,upper:3.59;deep:3.37,upper:-0.19;deep:-0.25,synchronous,-0.21736823256873,-2.4132199998144297,1.7997519153412096,0.0626894567226295,,False
+CFAP58,2,"upper,deep",down,0.0776242919369147,upper:4.12;deep:3.76,upper:-0.23;deep:-0.27,synchronous,-0.3560882964644033,-2.778100526880114,2.443468760829321,0.042207342741611,,False
+H2AFX,2,"upper,deep",up,0.0776242919369147,upper:2.30;deep:4.07,upper:0.22;deep:0.17,synchronous,1.7753358100691647,-1.606408692941498,3.096809153017866,-0.0506813287950063,,False
+PRKCA-AS1,2,"upper,deep",down,0.082552399987366,upper:3.46;deep:3.58,upper:-0.27;deep:-0.23,synchronous,0.1251506375483866,-1.976282665331341,2.2504856513386677,-0.0432741598638248,,False
+ADAM12,2,"upper,deep",down,0.0830987319290936,upper:3.56;deep:3.53,upper:-0.16;deep:-0.14,synchronous,-0.0224322003284717,-2.5266722777766435,2.023799293779073,-0.0205470615701249,,False
+PID1,2,"upper,deep",down,0.0850950612249962,upper:4.29;deep:3.50,upper:-0.12;deep:-0.11,synchronous,-0.7909287381161982,-2.94560587653203,2.0653005786070344,-0.0122078737209915,,False
+FILIP1L,2,"upper,deep",down,0.0914151300091842,upper:3.32;deep:3.91,upper:-0.20;deep:-0.15,synchronous,0.5986416284670475,-2.1734248324202223,2.844480847637441,-0.0507513589819648,,False
+MCHR2,2,"upper,deep",down,0.0914151300091842,upper:4.15;deep:2.86,upper:-0.13;deep:-0.17,synchronous,-1.288547263382597,-2.922423191125952,1.5337188946317917,0.0402526912640824,,False
+TRPC6,2,"upper,deep",up,0.0948163195070538,upper:4.20;deep:1.95,upper:0.24;deep:0.30,synchronous,-2.2484135850326847,-3.18725091041893,2.837054754391221,0.0586203185474688,,False

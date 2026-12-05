@@ -1,0 +1,16 @@
+class,seed,n_sig_q_prog_0.1,log
+glut,0,30,pv21_10_rep_9186725_0.out
+glut,1,45,pv21_10_rep_9186725_1.out
+glut,2,14,pv21_10_rep_9186725_2.out
+glut,3,26,pv21_10_rep_9186725_3.out
+glut,4,22,pv21_10_rep_9186725_4.out
+gaba,0,60,pv21_10_rep_9186725_5.out
+gaba,1,59,pv21_10_rep_9186725_6.out
+gaba,2,56,pv21_10_rep_9186725_7.out
+gaba,3,61,pv21_10_rep_9186725_8.out
+gaba,4,53,pv21_10_rep_9195954_9.out
+nonneuronal,0,2,pv21_10_rep_9195955_10.out
+nonneuronal,1,2,pv21_10_rep_9196217_11.out
+nonneuronal,2,2,pv21_10_rep_9196218_12.out
+nonneuronal,3,2,pv21_10_rep_9196443_13.out
+nonneuronal,4,2,pv21_10_rep_9196444_14.out

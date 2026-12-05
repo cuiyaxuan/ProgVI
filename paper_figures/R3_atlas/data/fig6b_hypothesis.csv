@@ -1,0 +1,2 @@
+glial_pairs,neuronal_synaptic_pairs,synaptic_genes_from,uncertainty,glial_tier,onset_glial,onset_neuronal_synaptic,delta (neuronal - glial),delta_lo,delta_hi,p_one_sided (delta <= 0)
+2,9,121 GMT sets matching 'synap',bootstrap,q/p primary,0.3304439229424986,0.3992496624566679,0.0688057395141693,-0.12796325108588058,0.07336980756426918,0.43333333333333335

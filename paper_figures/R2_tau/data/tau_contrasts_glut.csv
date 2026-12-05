@@ -1,0 +1,14 @@
+contrast,difference,ci_lo,ci_hi,P(diff > 0),expected
+tau_A vs Thal for ABeta,-0.04,-0.081,-0.003,0.018,>= 0 (tau keeps the stage information)
+tau_T vs Braak for pTau,-0.069,-0.133,-0.024,0.002,>= 0
+tau_A specificity | tau_T: ABeta - pTau,0.115,-0.083,0.329,0.872,> 0
+tau_T specificity | tau_A: pTau - ABeta,0.324,0.079,0.584,0.999,> 0
+Thal specificity | Braak: ABeta - pTau,0.252,0.04,0.49,0.99,> 0 (reference)
+Braak specificity | Thal: pTau - ABeta,0.382,0.142,0.649,1.0,> 0 (reference)
+tau_A beyond Thal (ABeta | Thal),-0.063,-0.284,0.167,0.294,> 0 if expression adds information
+tau_T beyond Braak (pTau | Braak),-0.164,-0.371,0.08,0.111,> 0 if expression adds information
+MMSE: tau_T - tau_A,-0.037,-0.222,0.157,0.339,< 0 (tau tracks cognition)
+CASI: tau_T - tau_A,0.047,-0.153,0.244,0.696,< 0
+APOE4: tau_A - tau_T,0.201,0.029,0.384,0.992,> 0 (APOE4 drives amyloid)
+tau_A: ABeta - Lewy,0.604,0.35,0.825,1.0,> 0
+tau_T: pTau - Lewy,0.647,0.432,0.852,1.0,> 0

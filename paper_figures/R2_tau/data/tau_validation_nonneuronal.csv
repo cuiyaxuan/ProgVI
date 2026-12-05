@@ -1,0 +1,61 @@
+tau,variable,controlling,mean,sd,n,estimate_avg_tau,ci_lo,ci_hi
+tau_A,CPS_Local_ABeta,-,0.739,0.017,84,0.738,0.577,0.838
+tau_A,CPS_Local_pTau,-,0.693,0.023,84,0.702,0.582,0.785
+tau_T,CPS_Local_pTau,-,0.761,0.025,84,0.756,0.651,0.829
+tau_T,CPS_Local_ABeta,-,0.591,0.021,84,0.575,0.409,0.693
+Thal_num,CPS_Local_ABeta,-,0.809,0.0,84,0.809,0.682,0.885
+Thal_num,CPS_Local_pTau,-,0.715,0.0,84,0.715,0.604,0.789
+Braak_num,CPS_Local_pTau,-,0.815,0.0,84,0.815,0.73,0.869
+Braak_num,CPS_Local_ABeta,-,0.651,0.0,84,0.651,0.517,0.751
+tau_A,CPS_Local_ABeta,tau_T,0.601,0.036,84,0.604,0.406,0.756
+tau_A,CPS_Local_pTau,tau_T,0.474,0.016,84,0.487,0.281,0.636
+tau_T,CPS_Local_pTau,tau_A,0.61,0.036,84,0.596,0.401,0.74
+tau_T,CPS_Local_ABeta,tau_A,0.294,0.031,84,0.26,0.005,0.465
+Thal_num,CPS_Local_ABeta,Braak_num,0.667,0.0,84,0.667,0.475,0.802
+Thal_num,CPS_Local_pTau,Braak_num,0.415,0.0,84,0.415,0.178,0.58
+Braak_num,CPS_Local_pTau,Thal_num,0.656,0.0,84,0.656,0.512,0.77
+Braak_num,CPS_Local_ABeta,Thal_num,0.275,0.0,84,0.275,0.036,0.467
+tau_A,CPS_Local_ABeta,Thal_num,-0.149,0.088,84,-0.232,-0.437,0.018
+tau_T,CPS_Local_pTau,Braak_num,-0.029,0.117,84,-0.099,-0.333,0.16
+tau_A_stage,CPS_Local_ABeta,Thal_num,,,84,,,
+tau_T_stage,CPS_Local_pTau,Braak_num,,,84,,,
+tau_A,Last MMSE Score,-,-0.359,0.073,79,-0.372,-0.559,-0.162
+tau_A,Last CASI Score,-,-0.473,0.033,69,-0.493,-0.664,-0.28
+tau_A,Dementia,-,0.489,0.032,84,0.504,0.322,0.661
+tau_A,APOE4_carrier,-,0.434,0.021,84,0.416,0.229,0.563
+tau_A,CERAD_num,-,0.656,0.046,84,0.685,0.541,0.794
+tau_A,Lewy_any,-,0.155,0.038,84,0.148,-0.073,0.354
+tau_A,LATE_any,-,0.195,0.051,84,0.18,-0.033,0.384
+tau_A,Last MMSE Score,Age at Death,-0.359,0.073,79,-0.372,-0.556,-0.161
+tau_A,Last CASI Score,Age at Death,-0.466,0.032,69,-0.488,-0.657,-0.274
+tau_A,Dementia,Age at Death,0.487,0.031,84,0.501,0.32,0.653
+tau_T,Last MMSE Score,-,-0.446,0.021,79,-0.462,-0.653,-0.24
+tau_T,Last CASI Score,-,-0.561,0.04,69,-0.581,-0.722,-0.387
+tau_T,Dementia,-,0.468,0.014,84,0.48,0.286,0.634
+tau_T,APOE4_carrier,-,0.283,0.021,84,0.282,0.08,0.47
+tau_T,CERAD_num,-,0.693,0.051,84,0.7,0.555,0.806
+tau_T,Lewy_any,-,0.123,0.052,84,0.136,-0.073,0.326
+tau_T,LATE_any,-,0.334,0.019,84,0.34,0.12,0.526
+tau_T,Last MMSE Score,Age at Death,-0.447,0.02,79,-0.464,-0.65,-0.253
+tau_T,Last CASI Score,Age at Death,-0.563,0.037,69,-0.583,-0.725,-0.389
+tau_T,Dementia,Age at Death,0.46,0.015,84,0.472,0.273,0.629
+Thal_num,Last MMSE Score,-,-0.375,0.0,79,-0.375,-0.558,-0.177
+Thal_num,Last CASI Score,-,-0.472,0.0,69,-0.472,-0.643,-0.27
+Thal_num,Dementia,-,0.522,0.0,84,0.522,0.346,0.668
+Thal_num,APOE4_carrier,-,0.488,0.0,84,0.488,0.33,0.622
+Thal_num,CERAD_num,-,0.688,0.0,84,0.688,0.537,0.802
+Thal_num,Lewy_any,-,0.168,0.0,84,0.168,-0.05,0.379
+Thal_num,LATE_any,-,0.2,0.0,84,0.2,-0.007,0.397
+Thal_num,Last MMSE Score,Age at Death,-0.376,0.0,79,-0.376,-0.56,-0.171
+Thal_num,Last CASI Score,Age at Death,-0.465,0.0,69,-0.465,-0.639,-0.261
+Thal_num,Dementia,Age at Death,0.522,0.0,84,0.522,0.343,0.666
+Braak_num,Last MMSE Score,-,-0.461,0.0,79,-0.461,-0.638,-0.243
+Braak_num,Last CASI Score,-,-0.584,0.0,69,-0.584,-0.728,-0.397
+Braak_num,Dementia,-,0.481,0.0,84,0.481,0.283,0.634
+Braak_num,APOE4_carrier,-,0.309,0.0,84,0.309,0.105,0.496
+Braak_num,CERAD_num,-,0.731,0.0,84,0.731,0.591,0.83
+Braak_num,Lewy_any,-,0.122,0.0,84,0.122,-0.095,0.322
+Braak_num,LATE_any,-,0.371,0.0,84,0.371,0.143,0.57
+Braak_num,Last MMSE Score,Age at Death,-0.463,0.0,79,-0.463,-0.637,-0.252
+Braak_num,Last CASI Score,Age at Death,-0.587,0.0,69,-0.587,-0.726,-0.399
+Braak_num,Dementia,Age at Death,0.474,0.0,84,0.474,0.276,0.627
